@@ -76,7 +76,7 @@ npm run verify
 npm run preview
 ```
 
-The MDX smoke test builds the example as a published article in an isolated `.astro/mdx-smoke/` output directory and verifies its components, browser assets, and feed rendering. It never publishes the draft. The production verifier checks the imported archive's exact `.html` routes, legacy redirects, asset hashes, local links, feed, sitemap, and draft exclusion. `node scripts/audit-content.mjs` additionally verifies the original migration's article text and recorded repairs.
+The MDX smoke test builds the example as a published article in an isolated `.astro/mdx-smoke/` output directory and verifies its components, browser assets, and feed rendering. It never publishes the draft. The production verifier checks the imported archive's exact `.html` routes, legacy redirects, asset hashes, local links, feed, sitemap, draft exclusion, and every retained ZIP copy against the original asset hashes.
 
 Pull requests run checks and upload the static site as a workflow artifact. Pushes to `master` build and deploy with `.github/workflows/deploy.yml` once **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. Keep **Custom domain** set to `julmar.com` and **Enforce HTTPS** enabled. The current DNS records do not change for this migration.
 
@@ -84,4 +84,8 @@ Pull requests run checks and upload the static site as a workflow artifact. Push
 
 All 110 live article URLs and the root image/download paths are retained. The 110 paths from the older checked-in `_site` output use dates one day earlier; static redirect pages send those aliases to the correct articles. On GitHub Pages these are HTML redirects, not server-issued HTTP 301 responses. Canonical URLs and feed links use `https://julmar.com`; imported Atom entry IDs retain their old identity so subscribers do not receive every article again.
 
-The original Jekyll files (`_posts`, `_site`, `images`, `samples`, `_config.yml`, and Ruby files) remain as frozen migration inputs for review and reproducibility. Astro only publishes `dist/`; edit articles under `src/content/blog/`, not `_posts/`. `npm run migrate:legacy` is a one-time import/recovery tool and overwrites imported Markdown from those frozen originals. It does not overwrite new MDX articles.
+Astro only publishes `dist/`. The maintained article sources are in `src/content/blog/`, pages are in `src/pages/`, and public images/downloads are in `public/`. The obsolete Jekyll pages, duplicate post/image sources, generated HTML, Ruby dependencies, and completed migration scripts have been removed. Their originals remain available in Git history before the cleanup.
+
+All ZIP files are deliberately retained, including the legacy copies in `samples/` and `_site/samples/`; these two directories are not published by Astro. Downloads served by the website come from `public/samples/`. Keep these files at their existing paths. The `_site/` ignore rule prevents accidentally committing old generated output again; the retained ZIP files are already tracked.
+
+`src/data/migration-manifest.json` remains an active compatibility baseline: verification uses its historical URLs and asset hashes, and the Atom feed uses it to preserve imported entry identities. The published custom-domain marker is `public/CNAME`; keep it set to `julmar.com`.
