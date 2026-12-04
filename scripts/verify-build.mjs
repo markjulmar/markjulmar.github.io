@@ -203,10 +203,7 @@ if (home) {
   for (const url of links) check(publishedUrls.has(url), `Homepage links to an unknown or unpublished article: ${url}`);
   check(tags(home).some(({ name, attrs }) => name === 'a' && attrs.href === '/contact/' && attrs.class?.split(/\s+/).includes('button')), 'Homepage must have a contact button pointing to /contact/.');
   checkContactLinks(home, 'Homepage');
-  const headings = [...home.matchAll(/<h[1-6]\b[^>]*>([^]*?)<\/h[1-6]\s*>/gi)].map((match) => plainText(match[1]));
-  for (const name of ['ConvertLearnToDoc', 'Docs Orchestration Agent', 'TAPI Libraries', 'DXPlus']) {
-    check(headings.includes(name), `Homepage is missing selected project ${name}.`);
-  }
+  check(!tags(home).some(({ attrs }) => attrs.class?.split(/\s+/).includes('project-card')), 'Selected public projects must appear on Work rather than the homepage.');
   // The user explicitly excluded a current developer-training service. Scope
   // this check to service/CTA sections, not historical About or archived posts.
   const serviceClasses = ['expertise-section', 'ai-section', 'contact-section'];
@@ -228,6 +225,10 @@ if (blog) {
 if (about) check(canonicalFrom(about) === absolute('/about/'), 'About page canonical must use https://julmar.com/about/.');
 if (work) {
   check(canonicalFrom(work) === absolute('/work/'), 'Selected work canonical must use https://julmar.com/work/.');
+  const headings = [...work.matchAll(/<h[1-6]\b[^>]*>([^]*?)<\/h[1-6]\s*>/gi)].map((match) => plainText(match[1]));
+  for (const name of ['ConvertLearnToDoc', 'Docs Orchestration Agent', 'TAPI Libraries', 'DXPlus']) {
+    check(headings.includes(name), `Selected work is missing project ${name}.`);
+  }
   const links = tags(work).filter(({ name }) => name === 'a').map(({ attrs }) => attrs.href);
   for (const repository of ['ConvertLearnToDoc', 'docs-orchestration-agent', 'atapi.net', 'itapi3', 'tsplib2', 'tsplib3', 'DXPlus']) {
     const url = `https://github.com/markjulmar/${repository}`;

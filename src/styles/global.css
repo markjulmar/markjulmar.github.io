@@ -52,6 +52,15 @@ svg { max-width: 100%; }
 .positioning h2 { font-size: clamp(2.2rem, 4vw, 3.1rem); }
 .lead { font-size: 1.125rem; line-height: 1.8; color: var(--muted); }
 .positioning .lead { margin-bottom: 24px; }
+.company-section { padding-bottom: 76px; }
+.company-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 44px 26px; list-style: none; padding: 0; margin: 0; }
+.company-item { flex: 0 1 calc((100% - 78px) / 4); min-width: 0; text-align: center; }
+.company-logo { display: flex; align-items: center; justify-content: center; height: 70px; margin-bottom: 21px; }
+.company-logo img { width: min(180px, 100%); height: 64px; object-fit: contain; }
+.company-name { font-size: 1rem; font-weight: 600; line-height: 1.5; min-height: 3em; margin: 0 0 7px; display: grid; place-items: center; }
+.company-relationship { color: var(--muted); font-size: .875rem; line-height: 1.6; margin: 0; }
+.work-project-section { border-top: 1px solid var(--line); padding: 70px 0 90px; }
+.work-project-intro { color: var(--muted); max-width: 740px; margin: 23px 0 0; }
 .section-heading { margin-bottom: 42px; }
 .section-heading h2 { margin-bottom: 0; }
 .section-heading-split { display: flex; align-items: flex-end; justify-content: space-between; gap: 25px; }
@@ -182,6 +191,7 @@ th { background: var(--pale); }
 .skip-link { position: absolute; top: -100px; left: 12px; background: #fff; color: var(--navy); padding: 10px 15px; z-index: 50; }
 .skip-link:focus { top: 8px; }
 @media (max-width: 800px) {
+  .company-item { flex-basis: calc((100% - 52px) / 3); }
   .expertise-grid { gap: 35px; }
   .ai-section { gap: 35px; padding: 40px 30px; }
   .contact-section { gap: 35px; grid-template-columns: 1.3fr 1fr; }
@@ -206,6 +216,12 @@ th { background: var(--pale); }
   .hero-panel > p:not(.eyebrow) { font-size: .9375rem; }
   .hero-image { object-position: 54% center; }
   .section-space { margin: 70px 0; }
+  .company-section { padding-bottom: 55px; }
+  .work-project-section { padding: 48px 0 65px; }
+  .company-grid { gap: 35px 22px; }
+  .company-item { flex-basis: calc((100% - 22px) / 2); }
+  .company-logo { height: 60px; margin-bottom: 15px; }
+  .company-logo img { height: 52px; }
   .positioning { text-align: left; }
   .positioning h2 br { display: none; }
   .lead { font-size: 1.0625rem; }

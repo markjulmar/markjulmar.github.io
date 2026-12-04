@@ -1,0 +1,17 @@
+---
+import { companies } from '../data/companies';
+---
+<section id="companies" class="company-section" aria-labelledby="company-title">
+  <header class="page-heading">
+    <p class="eyebrow">Selected career experience</p>
+    <h1 id="company-title">Companies I’ve helped.</h1>
+    <p class="lead">Across my career, I’ve contributed to these companies through employment, architecture consulting, custom software development, and collaborative projects.</p>
+  </header>
+  <ul class="company-grid" aria-label="Selected companies and contributions">
+    {companies.map((company) => <li class="company-item">
+      <div class="company-logo"><img src={company.logo} alt="" width="180" height="64" loading="lazy" /></div>
+      <p class="company-name">{company.name}</p>
+      {company.relationship && <p class="company-relationship">{company.relationship}</p>}
+    </li>)}
+  </ul>
+</section>

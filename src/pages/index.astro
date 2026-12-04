@@ -3,10 +3,8 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Contact from '../components/Contact.astro';
 import PostList from '../components/PostList.astro';
-import ProjectCard from '../components/ProjectCard.astro';
 import hero from '../assets/julmar-ai-hero-v1.png';
 import { getPosts } from '../lib/blog';
-import { projects } from '../data/projects';
 const posts = (await getPosts()).slice(0, 3);
 ---
 <Base wide>
@@ -45,10 +43,6 @@ const posts = (await getPosts()).slice(0, 3);
       <article><h3>Build a focused prototype</h3><p>Test the idea with a working example and make the assumptions, limitations, and review points visible.</p></article>
       <article><h3>Connect and evaluate</h3><p>Explore integration with existing tools and workflows, then use what you learn to decide the next step.</p></article>
     </div>
-  </section>
-  <section class="work-section section-space" aria-labelledby="work-title">
-    <div class="section-heading section-heading-split"><div><p class="eyebrow">Selected public projects</p><h2 id="work-title">Ideas put into code.</h2></div><a class="text-link" href="/work/">Explore the projects</a></div>
-    <div class="project-grid">{projects.map((project) => <ProjectCard project={project} />)}</div>
   </section>
   <section class="writing-section section-space" aria-labelledby="writing-title">
     <div class="section-heading section-heading-split"><div><p class="eyebrow">Writing &amp; ideas</p><h2 id="writing-title">From the blog archive.</h2></div><a class="text-link" href="/blog/">Browse all writing</a></div>

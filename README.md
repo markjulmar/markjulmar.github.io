@@ -17,11 +17,13 @@ Astro prints the local preview address. Draft posts are visible in the developme
 
 - `/` — the main business/profile homepage.
 - `/about/` — Mark's background and current focus.
-- `/work/` — selected public projects.
+- `/work/` — companies helped across Mark's career, followed by selected public projects.
 - `/blog/` — the full blog archive; existing article URLs remain unchanged.
 - `/contact/` — a project enquiry form delivered to `support@julmar.com`.
 
 Global branding and navigation live in `src/data/site.ts`; project summaries and repository links live in `src/data/projects.ts`. The legacy blog/feed identity stays in `src/lib/blog.ts`. The supplied logo is preserved as native vector paths under `public/brand/`, without its old training tagline. Its replacement tagline is editable HTML. Hero artwork is in `src/assets/` and is optimized to responsive WebP during the build; its generation prompt is in `docs/design/hero-prompt.txt`. Fonts are self-hosted.
+
+The Work page's company names, career context, and logo paths live in `src/data/companies.ts`. The self-hosted company marks are in `public/brand/companies/`, with source provenance in `docs/design/asset-notes.txt`.
 
 ## Contact form
 
