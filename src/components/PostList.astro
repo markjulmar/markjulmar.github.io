@@ -1,0 +1,12 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate } from '../lib/blog';
+interface Props { posts: CollectionEntry<'blog'>[]; compact?: boolean }
+const { posts, compact = false } = Astro.props;
+---
+<ul class:list={['post-list', { 'post-list-compact': compact }]}>
+  {posts.map((post) => <li>
+    <time class="post-meta" datetime={post.data.date}>{formatDate(post.data.date)}</time>
+    <h3><a class="post-link" href={post.data.url}>{post.data.title}</a></h3>
+  </li>)}
+</ul>

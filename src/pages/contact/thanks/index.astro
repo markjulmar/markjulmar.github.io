@@ -1,0 +1,13 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { contact } from '../../../data/contact';
+---
+<Base title="Thank you" canonical="/contact/thanks/" noindex>
+  <section class="thank-you">
+    <p class="eyebrow">Enquiry submitted</p>
+    <h1>Thanks for getting in touch.</h1>
+    <p class="lead">I'll review your message and respond using the email address you provided.</p>
+    <p>Need to add something? You can email <a href={`mailto:${contact.email}`}>{contact.email}</a>.</p>
+    <a class="button" href="/work/">Explore selected work</a>
+  </section>
+</Base>

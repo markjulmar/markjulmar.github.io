@@ -1,0 +1,26 @@
+---
+import type { Project } from '../data/projects';
+interface Props { project: Project; detailed?: boolean }
+const { project, detailed = false } = Astro.props;
+const Heading = detailed ? 'h2' : 'h3';
+---
+<article class:list={['project-card', { 'project-card-detailed': detailed }]} id={project.id}>
+  <div class="project-card-top"><span class="eyebrow">{project.category}</span>
+    <svg class="project-symbol" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      {project.id === 'docs-orchestration' ? <>
+        <path d="M12 12h24M12 36h24M12 12v24M36 12v24M12 12l24 24M36 12 12 36" />
+        <circle cx="12" cy="12" r="5"/><circle cx="36" cy="12" r="5"/><circle cx="12" cy="36" r="5"/><circle cx="36" cy="36" r="5"/>
+      </> : project.id === 'tapi' ? <>
+        <path d="M13 8h9l3 10-6 4c4 6 7 9 13 12l4-6 10 3v9c-20 3-37-14-33-32Z" transform="translate(-4 0)" />
+      </> : <><path d="M12 7h18l8 8v26H12zM30 7v9h8M18 23h14M18 29h14M18 35h9" />
+        {project.id === 'learn-to-doc' && <path d="M7 13v33h24" />}
+      </>}
+    </svg>
+  </div>
+  <Heading>{project.name}</Heading><p>{detailed ? project.detail : project.summary}</p>
+  <ul class="project-tags" aria-label="Technologies">{project.tags.map((tag) => <li>{tag}</li>)}</ul>
+  <p class="project-note">{project.note}</p>
+  <div class="project-links">{detailed || project.links.length === 1
+    ? project.links.map((link) => <a href={link.href}>{link.label}</a>)
+    : <a href={`/work/#${project.id}`}>Explore the TAPI libraries</a>}</div>
+</article>

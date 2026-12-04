@@ -1,15 +1,58 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import { getPosts, formatDate } from '../lib/blog';
-const posts = await getPosts();
+import Contact from '../components/Contact.astro';
+import PostList from '../components/PostList.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import hero from '../assets/julmar-ai-hero-v1.png';
+import { getPosts } from '../lib/blog';
+import { projects } from '../data/projects';
+const posts = (await getPosts()).slice(0, 3);
 ---
-<Base>
-  <h1 class="post-list-heading">Posts</h1>
-  <ul class="post-list">
-    {posts.map((post) => <li>
-      <time class="post-meta" datetime={post.data.date}>{formatDate(post.data.date)}</time>
-      <h2><a class="post-link" href={post.data.url}>{post.data.title}</a></h2>
-    </li>)}
-  </ul>
-  <p class="rss-subscribe">Subscribe <a href="/feed.xml">via RSS</a></p>
+<Base wide>
+  <section class="hero" aria-labelledby="hero-title">
+    <Image class="hero-image" src={hero} alt="" widths={[480, 960, 1654]} sizes="(max-width: 1080px) calc(100vw - 40px), 1010px" format="webp" loading="eager" fetchpriority="high" />
+    <div class="hero-panel"><p class="eyebrow">Software architecture &amp; applied AI</p>
+      <h1 id="hero-title">Make technology work for your business.</h1>
+      <p>Practical software, focused prototypes, and AI integration built around the way you work.</p>
+      <a class="button" href="/contact/">Discuss a project</a>
+    </div>
+  </section>
+  <section class="positioning section-space" aria-labelledby="intro-title">
+    <p class="eyebrow">Julmar · Mark Smith</p><h2 id="intro-title">Thoughtful architecture.<br />Useful software. Practical AI.</h2>
+    <p class="lead">I’m a software architect and developer with a background spanning applications, systems integration, and developer platforms. I bring that perspective to building software and exploring how AI can fit into a business.</p>
+    <a class="text-link" href="/about/">More about my background</a>
+  </section>
+  <section class="expertise-section section-space" aria-labelledby="expertise-title">
+    <div class="section-heading"><p class="eyebrow">Where I can help</p><h2 id="expertise-title">From a technical challenge<br />to a clear next step.</h2></div>
+    <div class="expertise-grid">
+      <article><div class="capability-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m24 5 19 10-19 10L5 15 24 5Zm-19 20 19 10 19-10M5 35l19 10 19-10" /></svg></div>
+        <h3>Software architecture<br />&amp; development</h3>
+        <p>Design decisions, application development, and integration across existing systems. Get a clearer view of the problem, make deliberate technical choices, and build the capabilities your business needs.</p>
+        <ul class="plain-list"><li>Architecture and technical direction</li><li>Application and service development</li><li>Integration and document workflows</li></ul>
+      </article>
+      <article><div class="capability-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="8"/><circle cx="7" cy="9" r="3"/><circle cx="41" cy="9" r="3"/><circle cx="7" cy="39" r="3"/><circle cx="41" cy="39" r="3"/><path d="m10 12 8 7m12 0 8-7M10 36l8-7m12 0 8 7"/></svg></div>
+        <h3>Applied AI<br />&amp; prototyping</h3>
+        <p>Work out where AI could be useful, build a focused prototype, and explore how it connects to your data, tools, and processes. Keep the business workflow at the center of the technical work.</p>
+        <ul class="plain-list"><li>AI use-case exploration</li><li>Working prototypes and agent workflows</li><li>Integration with existing business systems</li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="ai-section section-space" aria-labelledby="ai-title">
+    <div class="ai-intro"><p class="eyebrow">AI in your business</p><h2 id="ai-title">Start with a useful<br />business workflow.</h2><p>Knowledge retrieval, document processing, and workflow assistance are practical starting points. The goal is to understand what helps, what needs human review, and what fits your systems.</p><a class="text-link" href="/contact/">Talk through an AI use case</a></div>
+    <div class="ai-steps">
+      <article><h3>Identify the opportunity</h3><p>Choose a specific task, understand the people and data involved, and define what a useful result would look like.</p></article>
+      <article><h3>Build a focused prototype</h3><p>Test the idea with a working example and make the assumptions, limitations, and review points visible.</p></article>
+      <article><h3>Connect and evaluate</h3><p>Explore integration with existing tools and workflows, then use what you learn to decide the next step.</p></article>
+    </div>
+  </section>
+  <section class="work-section section-space" aria-labelledby="work-title">
+    <div class="section-heading section-heading-split"><div><p class="eyebrow">Selected public projects</p><h2 id="work-title">Ideas put into code.</h2></div><a class="text-link" href="/work/">Explore the projects</a></div>
+    <div class="project-grid">{projects.map((project) => <ProjectCard project={project} />)}</div>
+  </section>
+  <section class="writing-section section-space" aria-labelledby="writing-title">
+    <div class="section-heading section-heading-split"><div><p class="eyebrow">Writing &amp; ideas</p><h2 id="writing-title">From the blog archive.</h2></div><a class="text-link" href="/blog/">Browse all writing</a></div>
+    <PostList posts={posts} compact />
+  </section>
+  <Contact />
 </Base>

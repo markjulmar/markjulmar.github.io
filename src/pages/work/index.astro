@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import Contact from '../../components/Contact.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { projects } from '../../data/projects';
+---
+<Base title="Selected work" canonical="/work/" description="Selected public projects by Mark Smith: documentation tools, experimental AI workflows, Windows telephony libraries, and .NET document automation." wide>
+  <header class="page-heading"><p class="eyebrow">Selected public projects</p><h1>Tools, experiments,<br />and building blocks.</h1><p class="lead">A selection of public work across content tooling, applied AI, systems integration, and .NET libraries. Each repository provides its own details, licensing, and project status.</p></header>
+  <div class="project-grid work-project-grid">{projects.map((project) => <ProjectCard project={project} detailed />)}</div>
+  <Contact compact />
+</Base>

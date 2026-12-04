@@ -1,6 +1,6 @@
-# julmar.com Blog
+# julmar.com
 
-Wandering in the Wilderness — Mark Smith's developer blog, built with Astro, Markdown, and MDX, and hosted on GitHub Pages at https://julmar.com.
+Julmar — Mark Smith's software architecture and applied AI site, built with Astro, Markdown, and MDX, and hosted on GitHub Pages at https://julmar.com. The original Wandering in the Wilderness blog remains a section of the site.
 
 ## Develop locally
 
@@ -11,7 +11,25 @@ npm ci
 npm run dev
 ```
 
-Astro prints the local preview address. Draft posts are visible in the development server; production builds exclude them from pages, the homepage, feed, and sitemap.
+Astro prints the local preview address. Draft posts are visible in the development server; production builds exclude them from pages, the homepage, Blog archive, feed, and sitemap.
+
+## Site structure
+
+- `/` — the main business/profile homepage.
+- `/about/` — Mark's background and current focus.
+- `/work/` — selected public projects.
+- `/blog/` — the full blog archive; existing article URLs remain unchanged.
+- `/contact/` — a project enquiry form delivered to `support@julmar.com`.
+
+Global branding and navigation live in `src/data/site.ts`; project summaries and repository links live in `src/data/projects.ts`. The legacy blog/feed identity stays in `src/lib/blog.ts`. The supplied logo is preserved as native vector paths under `public/brand/`, without its old training tagline. Its replacement tagline is editable HTML. Hero artwork is in `src/assets/` and is optimized to responsive WebP during the build; its generation prompt is in `docs/design/hero-prompt.txt`. Fonts are self-hosted.
+
+## Contact form
+
+GitHub Pages serves static files, so the form uses [FormSubmit](https://formsubmit.co/) to deliver enquiries to `support@julmar.com`. It uses a standard HTML POST, so it works without JavaScript. The provider handles its spam check and redirects successful submissions to `/contact/thanks/`. Native required/email validation, a honeypot, and the provider's default reCAPTCHA remain enabled. There are no mail credentials or API keys in the site.
+
+**One-time activation is required:** after deployment, submit a test through `/contact/`, complete the provider's spam check, and follow the confirmation link sent to `support@julmar.com` (check spam too). Confirm that the test arrives and that a subsequent submission returns to the thank-you page. Until that confirmation is complete, delivery is not verified; FormSubmit holds submissions awaiting activation. The activation email can provide a random endpoint token to replace the email address in the public action URL. Update `src/data/contact.ts` if using that token or changing providers. Keep its thank-you URL absolute and HTTPS.
+
+The success page is excluded from the sitemap and marked `noindex`. A real end-to-end delivery test needs access to the recipient mailbox and is separate from the automated build checks. See the provider's [setup](https://formsubmit.co/) and [documentation](https://formsubmit.co/documentation).
 
 ## Write a post
 
@@ -44,7 +62,7 @@ import Counter from '../../components/Counter';
 <Counter client:visible initialCount={0} />
 ```
 
-`client:visible` loads interactive React code when the example becomes visible. Omit a client directive for static components. The unpublished `mdx-example.mdx` demonstrates both patterns. Preview it through the link on the local homepage. MDX treats braces and HTML-like tags as JSX, so keep code samples in fenced blocks; ordinary `.md` files do not have this restriction.
+`client:visible` loads interactive React code when the example becomes visible. Omit a client directive for static components. The unpublished `mdx-example.mdx` demonstrates both patterns. Preview it through the link on the local Blog archive at `/blog/`. MDX treats braces and HTML-like tags as JSX, so keep code samples in fenced blocks; ordinary `.md` files do not have this restriction.
 
 Put new images in `public/images/` and downloads in `public/samples/`; reference them as `/images/name.png` and `/samples/name.zip`.
 
