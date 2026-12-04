@@ -170,15 +170,25 @@ for (const [alias, canonical] of legacyRedirects) {
   check(canonicalFrom(redirect) === absolute(canonical), `${alias}: canonical must point to ${canonical}`);
 }
 
+let retainedZipCopies = 0;
 for (const asset of manifest.assets) {
   const relative = asset.path.replace(/^\//, '');
+  const isZip = /\.zip$/i.test(relative);
+  // Published assets now live only in public/. Keep checking the immutable
+  // migration hashes after removing the old Jekyll inputs. Every ZIP copy is
+  // intentionally retained, including the two unpublished legacy locations.
   for (const [label, filename] of [
-    ['original', path.join(root, relative)], ['public', path.join(root, 'public', relative)], ['built', path.join(dist, relative)],
+    ['public', path.join(root, 'public', relative)], ['built', path.join(dist, relative)],
+    ...(isZip ? [
+      ['legacy sample', path.join(root, relative)],
+      ['legacy build sample', path.join(root, '_site', relative)],
+    ] : []),
   ]) {
     if (label === 'built' && !builtOutputPaths.has(filename)) { errors.push(`Built asset missing or has incorrect filename case: ${asset.path}`); continue; }
     if (!await isFile(filename)) { errors.push(`${label} asset missing: ${asset.path}`); continue; }
     const bytes = await readFile(filename);
     check(bytes.length === asset.bytes && sha256(bytes) === asset.sha256, `${label} asset bytes changed: ${asset.path}`);
+    if (isZip && label !== 'built') retainedZipCopies++;
   }
 }
 
@@ -383,5 +393,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(`Verified ${manifest.posts.length} original article URLs, ${published.length} published posts, and ${legacyRedirects.size} legacy redirects.`);
-console.log(`Verified ${manifest.assets.length} byte-identical original/public/built assets and ${localReferences} local references across ${htmlFiles.length} HTML files.`);
+console.log(`Verified ${manifest.assets.length} byte-identical public/built assets, ${retainedZipCopies} retained repository ZIP copies, and ${localReferences} local references across ${htmlFiles.length} HTML files.`);
 console.log(`Verified main-site branding/navigation, contact form and noindex thank-you page, homepage featured articles, full Blog archive, Work, About, 404, Atom feed, sitemap, canonical domain, CNAME, and ${drafts.length} excluded draft${drafts.length === 1 ? '' : 's'}.`);
