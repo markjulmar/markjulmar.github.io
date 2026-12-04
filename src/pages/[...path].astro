@@ -11,7 +11,8 @@ interface Props { post: CollectionEntry<'blog'> }
 const { post } = Astro.props;
 const { Content } = await render(post);
 ---
-<Base title={post.data.title} description={postDescription(post)} canonical={post.data.url} articleDate={post.data.date}>
+<Base title={post.data.title} description={postDescription(post)} canonical={post.data.url} articleDate={post.data.date} blog>
+  <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/blog/">Blog</a><span>Wandering in the Wilderness</span></nav>
   <article class="post">
     <header class="post-header"><h1 class="post-title">{post.data.title}</h1>
       <p class="post-meta"><time datetime={post.data.date}>{formatDate(post.data.date)}</time></p>

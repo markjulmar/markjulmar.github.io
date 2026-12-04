@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: wide website hero artwork for julmar.com, approximately 16:9 / 3:2, displayed in a 1010 by 580 pixel hero with a centered white text panel.
+Primary request: original abstract technology and AI artwork that suggests software architecture and applied artificial intelligence through precise computational structures, layered translucent glass, and fine flowing data pathways.
+Style: polished editorial and architectural abstraction, sophisticated and restrained, crisp material detail and subtle spatial depth.
+Composition: wide landscape, visual detail concentrated toward the outer thirds, a calm darker or mid-blue center behind the white headline panel, and enough visual interest near the center to survive a narrow mobile center crop. Avoid one extreme-edge focal object.
+Lighting and mood: considered, precise, calm, confident; soft luminous edges without neon excess.
+Color palette: deep navy, royal blue, and light blue, coordinated with Julmar's existing blue logo. Very restrained cool-white highlights.
+Constraints: no text, letters, numbers, logos, watermark, gadgets, people, brains, robots, or invented brand symbols. Do not copy any image or asset from the reference website. Do not alter or redraw the Julmar logo.

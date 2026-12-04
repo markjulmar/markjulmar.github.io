@@ -1,0 +1,5 @@
+Julmar main-site assets
+
+Hero: src/assets/julmar-ai-hero-v1.png, 1654 x 951, generated with the built-in image generation tool. The exact prompt is in hero-prompt.txt. Astro produces responsive WebP delivery assets during the build.
+
+Logos: public/brand/julmar-wordmark.svg and julmar-mark.svg are derived from the supplied vector brand artwork. Original logo paths and exported colors are preserved. The legacy training tagline was removed at the user's request; the current Software Architecture & Applied AI tagline is separate HTML. The horizontal lockup repositions the original mark alongside its wordmark without redrawing either. Additional stacked and PNG variants are retained for reuse.

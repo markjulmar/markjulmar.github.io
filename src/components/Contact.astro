@@ -1,0 +1,12 @@
+---
+import { brand } from '../data/site';
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<section id="contact" class:list={['contact-section', { 'contact-section-compact': compact }]} aria-labelledby="contact-title">
+  <div class="contact-copy"><p class="eyebrow">Start a conversation</p>
+    <h2 id="contact-title">Have a software challenge or an AI idea?</h2>
+    <p>I'm open to conversations about selected consulting engagements. If you're exploring how AI could fit into your business, or need help with software architecture and development, let's talk about the problem you want to solve.</p>
+  </div>
+  <div class="contact-actions"><a class="button" href="/contact/">Send an enquiry</a><a class="text-link" href={brand.github}>Explore my GitHub projects</a></div>
+</section>

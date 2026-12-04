@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts, site } from '../../lib/blog';
+const posts = await getPosts();
+const years = [...new Set(posts.map((post) => post.data.date.slice(0, 4)))];
+---
+<Base title="Blog" description={site.description} canonical="/blog/" wide blog>
+  <header class="page-heading"><p class="eyebrow">The blog</p><h1>{site.title}</h1><p class="lead">{site.description} An archive of software development notes, examples, and ideas.</p><a class="text-link" href="/feed.xml">Subscribe via RSS</a></header>
+  <div class="archive-layout"><nav class="archive-years" aria-label="Archive years"><span class="eyebrow">Browse by year</span>{years.map((year) => <a href={`#year-${year}`}>{year}</a>)}</nav>
+    <div class="archive-posts">{years.map((year) => <section class="archive-year" id={`year-${year}`} aria-labelledby={`heading-${year}`}><h2 id={`heading-${year}`}>{year}</h2><PostList posts={posts.filter((post) => post.data.date.startsWith(year))} /></section>)}</div>
+  </div>
+</Base>
