@@ -1,16 +1,34 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Contact from '../../components/Contact.astro';
+import { Image } from 'astro:assets';
+import portrait from '../../assets/mark-smith-headshot-v1.png';
+import { brand } from '../../data/site';
 ---
-<Base title="About Mark Smith" canonical="/about/" description="Mark Smith's background in software architecture, application development, technical platforms, and applied AI." wide>
-  <header class="page-heading"><p class="eyebrow">The person behind Julmar</p><h1>Hi, I’m Mark Smith.</h1><p class="lead">Software architecture, development, and applied AI—with a perspective shaped by building for different platforms, teams, and problems.</p></header>
-  <div class="about-layout"><div class="about-mark"><img src="/brand/julmar-mark.svg" alt="Julmar monogram" width="220" height="220" /><p>Software Architecture<br />&amp; Applied AI</p></div>
-    <div class="prose"><h2>A background in building.</h2>
-      <p>Julmar is my space for software, ideas, and selected public projects. My work has spanned mainframes, Windows and desktop applications, graphics-intensive programs, telephony libraries, and cloud-based platforms.</p>
-      <p>Earlier in my career, I worked as an instructor and consultant with DevelopMentor and Wintellect. I was a Microsoft MVP for several years, then joined Xamarin, where I helped launch and build Xamarin University. That path led me to Microsoft, where I oversee the authoring, build, and publishing aspects of <a href="https://learn.microsoft.com">Microsoft Learn</a>.</p>
-      <h2>Connecting software to the work it serves.</h2><p>My focus for Julmar is software architecture and development, alongside applied AI and prototyping. I’m interested in how useful AI capabilities can connect to a business’s existing data, tools, and workflows.</p>
-      <p>I’m open to conversations about selected consulting work in these areas. The best starting point is a concrete problem and a discussion of what a useful next step could be.</p>
-      <h2>The writing continues here.</h2><p><a href="/blog/">Wandering in the Wilderness</a> preserves the original blog archive, including its code examples and downloads. It remains a place for technical notes and future writing.</p>
+<Base title="About Mark Smith" canonical="/about/" description="Meet Mark Smith: software architect, developer, and technical product leader with more than 30 years of experience in enterprise platforms, cloud, and applied AI." wide>
+  <header class="page-heading"><p class="eyebrow">The person behind Julmar</p><h1>Hi, I’m Mark Smith.</h1><p class="lead">Software architect, developer, and technical product leader. I connect business goals with the software, platforms, and AI capabilities that help people get work done.</p></header>
+  <div class="about-layout">
+    <figure class="about-profile">
+      <Image class="about-portrait" src={portrait} alt="Mark Smith" widths={[300, 600, 900]} sizes="(max-width: 600px) 320px, (max-width: 800px) 230px, 300px" format="webp" loading="eager" />
+      <figcaption><strong class="profile-name">Mark Smith</strong><p class="profile-focus">Software architecture &amp; development<br />Applied AI &amp; prototyping</p>
+        <nav class="profile-social" aria-label="Mark Smith's profiles">
+          <a href={brand.github} aria-label="Mark Smith on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 .297C5.37.297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.725-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.838 1.237 1.838 1.237 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.52 11.52 0 0 1 3.003-.404c1.02.005 2.045.138 3.003.404 2.291-1.552 3.297-1.23 3.297-1.23.655 1.652.243 2.873.119 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.625-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.596 24 12.297c0-6.627-5.373-12-12-12" /></svg></a>
+          <a href={brand.linkedin} aria-label="Mark Smith on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.555V9h3.564v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z" /></svg></a>
+        </nav>
+      </figcaption>
+    </figure>
+    <div class="prose"><h2>Engineering depth. Product perspective.</h2>
+      <p>My background spans more than 30 years of building software, guiding technical architecture, and leading product and platform teams. I combine hands-on experience in C++, C#, .NET, and Azure with a focus on the business problem a system needs to solve.</p>
+      <p>Today, I’m a Principal PDM Manager at Microsoft, leading <a href="https://learn.microsoft.com">Microsoft Learn</a> across customer experiences, infrastructure, knowledge services, and partnerships. My portfolio includes authoring and publishing, localization, reference API generation, and services that deliver trusted knowledge to people and AI agents.</p>
+      <p>A growing part of that work is applying AI to content authoring, validation, and maintenance, and making authoritative information available through the Model Context Protocol (MCP). It brings product strategy, software architecture, governance, and practical experimentation together.</p>
+      <h2>A career built on useful software.</h2>
+      <p>My early work in C and x86 assembly included OS/2 security and graphics software. I later founded Julmar and delivered architecture and custom software solutions in C++ and .NET, working directly with client teams to review designs, diagnose performance problems, and build systems across different industries.</p>
+      <p>Those projects included real-time telecom call-routing and billing platforms, a Windows telephony driver SDK, home automation integrations, and medical-device touchscreen software. I also contributed to the OPC.NET specification and reference application for industrial process control, and worked with Microsoft Research and the University of Texas at Austin on RNA analysis software and .NET Bio.</p>
+      <p>I helped build Xamarin University before joining Microsoft through the Xamarin acquisition, then moved into Microsoft Learn’s product and platform leadership. I was also a Microsoft MVP in Windows desktop development.</p>
+      <h2>Practical AI, grounded in your business.</h2>
+      <p>My focus for Julmar is software architecture and development, alongside applied AI and prototyping. I’m interested in where AI can make an existing workflow more useful, how it connects to your data and tools, and what a focused prototype can teach us before a larger investment.</p>
+      <p>I’ve completed my MBA studies with a focus on Project Management at the University of Louisiana at Lafayette, bringing that business perspective to technical decisions, investment priorities, and effective delivery.</p>
+      <p>You can explore my <a href="/work/">selected public projects</a> or read technical notes in <a href="/blog/">Wandering in the Wilderness</a>.</p>
       <p class="personal-note">Thoughts expressed on this site are mine and do not reflect the opinions or thoughts of my employer.</p>
     </div>
   </div><Contact compact />

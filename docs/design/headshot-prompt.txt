@@ -1,0 +1,8 @@
+Use case: identity-preserve
+Asset type: polished photographic portrait for the About page of Julmar.com, a software architecture and applied AI consulting site.
+Input image: the provided headshot-2025.jpeg is the edit target and the sole source of this person's identity.
+Primary request: edit this exact photograph into a natural, refined professional chest-up/shoulders portrait. Preserve this exact man's identity, facial proportions, age, blue eyes, black rectangular glasses, silver-brown hair and distinctive smile, and preserve his navy patterned shirt. Retain natural skin texture and realistic fine lines; only restrained photographic retouching.
+Composition: an upright head-and-shoulders portrait, approximately square or gentle 4:5 portrait framing, with the full hair visible and comfortable breathing room above it, shoulders visible and no hands or table foreground. Correct the casual camera tilt naturally, without changing his face or pose into a different person.
+Lighting/color: neutralize the strong orange indoor color cast, balance the skin tones naturally, gently improve exposure, contrast and crispness, retain believable soft photographic light.
+Background: simplify the distracting restaurant/park background into a softly blurred, understated cool neutral gray-blue photographic setting. Clean and calm, with subtle depth, compatible with a white/navy business website; no fabricated AI graphics, office props, or scenery.
+Constraints: photorealistic edit of this exact person, not a new or idealized face. No age reduction, plastic skin, facial reshaping, altered teeth, changed glasses, suit, tie, text, logo, watermark or transparent background.
