@@ -1,0 +1,2577 @@
+{
+  "source": "Original Jekyll _posts, images, samples, and checked-in _site route aliases",
+  "canonicalSite": "https://julmar.com",
+  "postCount": 110,
+  "legacyAliasCount": 110,
+  "assetCount": 182,
+  "posts": [
+    {
+      "source": "_posts/2005-08-24-installing-visual-studio-team-systems.markdown",
+      "output": "src/content/blog/2005-08-24-installing-visual-studio-team-systems.md",
+      "title": "Installing Visual Studio Team Systems",
+      "date": "2005-08-24",
+      "originalDate": "2005-08-24T00:00:00.0000000",
+      "url": "/dotnet/2005/08/24/installing-visual-studio-team-systems.html",
+      "legacyUrls": [
+        "/dotnet/2005/08/23/installing-visual-studio-team-systems.html"
+      ],
+      "sourceSha256": "494fdc3a59529800a9a25a6d0704e58c7a1b15843781b03d6476bcf3aa8c70ec",
+      "originalBodySha256": "893ab9d83525ee4bc887044d5954fc6ec1d58b8fe3d83acea59cba74e4934131",
+      "migratedBodySha256": "893ab9d83525ee4bc887044d5954fc6ec1d58b8fe3d83acea59cba74e4934131",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2005-08-25-cheating-on-my-computer.markdown",
+      "output": "src/content/blog/2005-08-25-cheating-on-my-computer.md",
+      "title": "Cheating on my computer..",
+      "date": "2005-08-25",
+      "originalDate": "2005-08-25T00:00:00.0000000",
+      "url": "/dotnet/2005/08/25/cheating-on-my-computer.html",
+      "legacyUrls": [
+        "/dotnet/2005/08/24/cheating-on-my-computer.html"
+      ],
+      "sourceSha256": "68ce8e79678eabcc03231ff6b52e2f8937d8a6c2af99193ac0cd4270fa3f7149",
+      "originalBodySha256": "6639dea94ea0f77ad6bc10d730e419cf687bbcda4d65352e949fda76f0899390",
+      "migratedBodySha256": "6639dea94ea0f77ad6bc10d730e419cf687bbcda4d65352e949fda76f0899390",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-02-15-atapi-for-net-2-0.markdown",
+      "output": "src/content/blog/2006-02-15-atapi-for-net-2-0.md",
+      "title": "ATAPI for .NET 2.0",
+      "date": "2006-02-15",
+      "originalDate": "2006-02-15T00:00:00.0000000",
+      "url": "/tapi/2006/02/15/atapi-for-net-2-0.html",
+      "legacyUrls": [
+        "/tapi/2006/02/14/atapi-for-net-2-0.html"
+      ],
+      "sourceSha256": "63edda4992e1f8698fd53d7f19d6498ad463c3f82deaa21de92300a46be9ad98",
+      "originalBodySha256": "e5578f7673db7a0cfe9d2d90db7f572f148f273baa03d2e636d2d5f13481e77d",
+      "migratedBodySha256": "e5578f7673db7a0cfe9d2d90db7f572f148f273baa03d2e636d2d5f13481e77d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-02-16-unknown-new-vs-net-2005-feature-calling-delegate-invoke-directly.markdown",
+      "output": "src/content/blog/2006-02-16-unknown-new-vs-net-2005-feature-calling-delegate-invoke-directly.md",
+      "title": "Unknown new VS.NET 2005 feature - Calling Delegate.Invoke directly",
+      "date": "2006-02-16",
+      "originalDate": "2006-02-16T00:00:00.0000000",
+      "url": "/dotnet/2006/02/16/unknown-new-vs-net-2005-feature-calling-delegate-invoke-directly.html",
+      "legacyUrls": [
+        "/dotnet/2006/02/15/unknown-new-vs-net-2005-feature-calling-delegate-invoke-directly.html"
+      ],
+      "sourceSha256": "89ce4b6fd23c69dc98a685dae8cf825451f825cbe09076f3dbfdd9c58b0cecdd",
+      "originalBodySha256": "1c053edc4db73ea4fb2e7db87f952b3b7bcad11cb77bfe37fc2b88388349ce21",
+      "migratedBodySha256": "1c053edc4db73ea4fb2e7db87f952b3b7bcad11cb77bfe37fc2b88388349ce21",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-02-17-code-snippets-are-cool.markdown",
+      "output": "src/content/blog/2006-02-17-code-snippets-are-cool.md",
+      "title": "Code Snippets are cool",
+      "date": "2006-02-17",
+      "originalDate": "2006-02-17T00:00:00.0000000",
+      "url": "/dotnet/2006/02/17/code-snippets-are-cool.html",
+      "legacyUrls": [
+        "/dotnet/2006/02/16/code-snippets-are-cool.html"
+      ],
+      "sourceSha256": "17b36bb74c03d0862908e01fd821fd273a009d6cf135f0fbf845d4acd895a07c",
+      "originalBodySha256": "f3758288c92cc0928654db53cace8f09908df2c86c9d16e2c76190cc1cd91006",
+      "migratedBodySha256": "f3758288c92cc0928654db53cace8f09908df2c86c9d16e2c76190cc1cd91006",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-03-wrapping-the-tapi-3-0-api-with-ccli.markdown",
+      "output": "src/content/blog/2006-03-03-wrapping-the-tapi-3-0-api-with-ccli.md",
+      "title": "Wrapping the TAPI 3.0 API with C++/CLI",
+      "date": "2006-03-03",
+      "originalDate": "2006-03-03T00:00:00.0000000",
+      "url": "/tapi/2006/03/03/wrapping-the-tapi-3-0-api-with-ccli.html",
+      "legacyUrls": [
+        "/tapi/2006/03/02/wrapping-the-tapi-3-0-api-with-ccli.html"
+      ],
+      "sourceSha256": "ef76522956cabbe4abd3bf9eb4af778597532c7cba2974a3bffe6b87cbd48f6b",
+      "originalBodySha256": "5b12f9213309ad2e62a81490f351def588dedec9c3b968916bce44cfd908af35",
+      "migratedBodySha256": "5b12f9213309ad2e62a81490f351def588dedec9c3b968916bce44cfd908af35",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-06-managing-media-streams-with-tapi-3-0.markdown",
+      "output": "src/content/blog/2006-03-06-managing-media-streams-with-tapi-3-0.md",
+      "title": "Managing Media Streams with TAPI 3.0",
+      "date": "2006-03-06",
+      "originalDate": "2006-03-06T00:00:00.0000000",
+      "url": "/tapi/2006/03/06/managing-media-streams-with-tapi-3-0.html",
+      "legacyUrls": [
+        "/tapi/2006/03/05/managing-media-streams-with-tapi-3-0.html"
+      ],
+      "sourceSha256": "3a6d30599fbc2b610ee3072e69b9bc8b5ad73b3522904f6fcece1aba9973a8b2",
+      "originalBodySha256": "16b728a5cc3828f4dae680256c64340a2dc108f7ff3c6b1f7da8352ea5f3d86a",
+      "migratedBodySha256": "16b728a5cc3828f4dae680256c64340a2dc108f7ff3c6b1f7da8352ea5f3d86a",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-07-debugging-the-underlying-telephony-calls.markdown",
+      "output": "src/content/blog/2006-03-07-debugging-the-underlying-telephony-calls.md",
+      "title": "Debugging the underlying Telephony calls",
+      "date": "2006-03-07",
+      "originalDate": "2006-03-07T00:00:00.0000000",
+      "url": "/tapi/2006/03/07/debugging-the-underlying-telephony-calls.html",
+      "legacyUrls": [
+        "/tapi/2006/03/06/debugging-the-underlying-telephony-calls.html"
+      ],
+      "sourceSha256": "46500e7009f26b29cca0e11c8b575ad43314484d262766d9277d02376177a92d",
+      "originalBodySha256": "7b9bff9a21950b0493066ef7bd6a2e14e478670c955f954cea5a5b01ed7d9faf",
+      "migratedBodySha256": "7b9bff9a21950b0493066ef7bd6a2e14e478670c955f954cea5a5b01ed7d9faf",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-07-new-digit-monitoring-sample-available.markdown",
+      "output": "src/content/blog/2006-03-07-new-digit-monitoring-sample-available.md",
+      "title": "New Digit Monitoring Sample available",
+      "date": "2006-03-07",
+      "originalDate": "2006-03-07T00:00:00.0000000",
+      "url": "/tapi/2006/03/07/new-digit-monitoring-sample-available.html",
+      "legacyUrls": [
+        "/tapi/2006/03/06/new-digit-monitoring-sample-available.html"
+      ],
+      "sourceSha256": "7b2c6645b2e53b8d1cd0dcd959b70bd438e905589d7eb5ce5556b5da0b8edea6",
+      "originalBodySha256": "ead58783a1eb94cd5386366d57285acdeb0b04cfc49bae72126acbc67ce1b65a",
+      "migratedBodySha256": "ead58783a1eb94cd5386366d57285acdeb0b04cfc49bae72126acbc67ce1b65a",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-13-handling-unhandled-exceptions-in-net-2-0.markdown",
+      "output": "src/content/blog/2006-03-13-handling-unhandled-exceptions-in-net-2-0.md",
+      "title": "Handling Unhandled Exceptions in .NET 2.0",
+      "date": "2006-03-13",
+      "originalDate": "2006-03-13T00:00:00.0000000",
+      "url": "/dotnet/2006/03/13/handling-unhandled-exceptions-in-net-2-0.html",
+      "legacyUrls": [
+        "/dotnet/2006/03/12/handling-unhandled-exceptions-in-net-2-0.html"
+      ],
+      "sourceSha256": "8b5357403e054f7a1d011730de2cb183f1a31bf03f82147ee80df47f211b8765",
+      "originalBodySha256": "c843e00d2802ec6d3318d45ab59e6fd26392ce210bdff006f7fbe37cc4164420",
+      "migratedBodySha256": "c843e00d2802ec6d3318d45ab59e6fd26392ce210bdff006f7fbe37cc4164420",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-15-fun-with-forwarding.markdown",
+      "output": "src/content/blog/2006-03-15-fun-with-forwarding.md",
+      "title": "Fun with forwarding..",
+      "date": "2006-03-15",
+      "originalDate": "2006-03-15T00:00:00.0000000",
+      "url": "/tapi/2006/03/15/fun-with-forwarding.html",
+      "legacyUrls": [
+        "/tapi/2006/03/14/fun-with-forwarding.html"
+      ],
+      "sourceSha256": "0d1ec40df6e6350f668c7bb9a9354198bfc6df43a6e7357e9bbf8fe412d5e9d0",
+      "originalBodySha256": "d8fadff14dd79469fade4439bd582b8e12e2d4135fc8f83ae70c9c410ae28ff7",
+      "migratedBodySha256": "d8fadff14dd79469fade4439bd582b8e12e2d4135fc8f83ae70c9c410ae28ff7",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-17-remember-to-unregister-your-anonymous-delegate.markdown",
+      "output": "src/content/blog/2006-03-17-remember-to-unregister-your-anonymous-delegate.md",
+      "title": "Remember to unregister your anonymous delegate!",
+      "date": "2006-03-17",
+      "originalDate": "2006-03-17T00:00:00.0000000",
+      "url": "/dotnet/2006/03/17/remember-to-unregister-your-anonymous-delegate.html",
+      "legacyUrls": [
+        "/dotnet/2006/03/16/remember-to-unregister-your-anonymous-delegate.html"
+      ],
+      "sourceSha256": "cd6f3507010dd69a96aabedcd6095a168e49b65ab3c26ff7abee0c6fc791cd9d",
+      "originalBodySha256": "a702d27e539a3b7e59cd6f9bcf6e763722e27bea7eb3bc4b07ead30566afa9db",
+      "migratedBodySha256": "a702d27e539a3b7e59cd6f9bcf6e763722e27bea7eb3bc4b07ead30566afa9db",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-20-creating-synchronization-sensitive-components.markdown",
+      "output": "src/content/blog/2006-03-20-creating-synchronization-sensitive-components.md",
+      "title": "Creating synchronization sensitive components",
+      "date": "2006-03-20",
+      "originalDate": "2006-03-20T00:00:00.0000000",
+      "url": "/dotnet/2006/03/20/creating-synchronization-sensitive-components.html",
+      "legacyUrls": [
+        "/dotnet/2006/03/19/creating-synchronization-sensitive-components.html"
+      ],
+      "sourceSha256": "84e2eac7d95f73bf6b27359eb45deb55ee7dffdea79a0808022adf26c9e4ea69",
+      "originalBodySha256": "50d29b28d7315647ad41670aa1dac40e8c1f5eb47350ee4062db5d0c90daea7e",
+      "migratedBodySha256": "50d29b28d7315647ad41670aa1dac40e8c1f5eb47350ee4062db5d0c90daea7e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-22-implementing-disposable-components.markdown",
+      "output": "src/content/blog/2006-03-22-implementing-disposable-components.md",
+      "title": "Implementing disposable components",
+      "date": "2006-03-22",
+      "originalDate": "2006-03-22T00:00:00.0000000",
+      "url": "/dotnet/2006/03/22/implementing-disposable-components.html",
+      "legacyUrls": [
+        "/dotnet/2006/03/21/implementing-disposable-components.html"
+      ],
+      "sourceSha256": "d24c9e86b74bff444a3cfc4181465cc73c60a82ee6c7a6d4429faab92421ebad",
+      "originalBodySha256": "ef15067956666e3a554c98d624ed181663e04b46f46a8329dd80a0794d12acc8",
+      "migratedBodySha256": "ef15067956666e3a554c98d624ed181663e04b46f46a8329dd80a0794d12acc8",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-24-rotor-sscli-version-2-0-is-now-out.markdown",
+      "output": "src/content/blog/2006-03-24-rotor-sscli-version-2-0-is-now-out.md",
+      "title": "Rotor (SSCLI) Version 2.0 is now out!",
+      "date": "2006-03-24",
+      "originalDate": "2006-03-24T00:00:00.0000000",
+      "url": "/dotnet/2006/03/24/rotor-sscli-version-2-0-is-now-out.html",
+      "legacyUrls": [
+        "/dotnet/2006/03/23/rotor-sscli-version-2-0-is-now-out.html"
+      ],
+      "sourceSha256": "61c3eb02d684068404017117edd2cee18a994142011bba48e7b3a509fd304859",
+      "originalBodySha256": "3e665e4cc9dc188c2f0dec6492d5a8db6ed4d992a0f979a869a03ca4617b4fdd",
+      "migratedBodySha256": "3e665e4cc9dc188c2f0dec6492d5a8db6ed4d992a0f979a869a03ca4617b4fdd",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-03-30-itapi3-update-posted.markdown",
+      "output": "src/content/blog/2006-03-30-itapi3-update-posted.md",
+      "title": "ITAPI3 update posted",
+      "date": "2006-03-30",
+      "originalDate": "2006-03-30T00:00:00.0000000",
+      "url": "/tapi/2006/03/30/itapi3-update-posted.html",
+      "legacyUrls": [
+        "/tapi/2006/03/29/itapi3-update-posted.html"
+      ],
+      "sourceSha256": "ffd1588c220a89a5ff7dd1bbe49b656cd1963d1595111cb109f548547126ac9f",
+      "originalBodySha256": "4799449081f3ace97a5e9be9571c039585f15dce0a1be876658fbd56701ad485",
+      "migratedBodySha256": "4799449081f3ace97a5e9be9571c039585f15dce0a1be876658fbd56701ad485",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-04-04-platform-type-observations.markdown",
+      "output": "src/content/blog/2006-04-04-platform-type-observations.md",
+      "title": "Platform type observations..",
+      "date": "2006-04-04",
+      "originalDate": "2006-04-04T00:00:00.0000000",
+      "url": "/dotnet/2006/04/04/platform-type-observations.html",
+      "legacyUrls": [
+        "/dotnet/2006/04/03/platform-type-observations.html"
+      ],
+      "sourceSha256": "2fa7ce55fed7c54b9a3348101a252ede12653c4ba9c7fed27a709344e39b4bbc",
+      "originalBodySha256": "ea0ac76b0442666d40a10f99fe23620ccc923b2dd50ebd6f1427420bcf01350d",
+      "migratedBodySha256": "ea0ac76b0442666d40a10f99fe23620ccc923b2dd50ebd6f1427420bcf01350d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-04-20-atapi-net-updated-for-vb-net.markdown",
+      "output": "src/content/blog/2006-04-20-atapi-net-updated-for-vb-net.md",
+      "title": "ATAPI.NET updated for VB.NET",
+      "date": "2006-04-20",
+      "originalDate": "2006-04-20T00:00:00.0000000",
+      "url": "/tapi/2006/04/20/atapi-net-updated-for-vb-net.html",
+      "legacyUrls": [
+        "/tapi/2006/04/19/atapi-net-updated-for-vb-net.html"
+      ],
+      "sourceSha256": "8268dfd8a005f468ee6d3edfc7468f3631e891fe27b37fa503642a8b480649c9",
+      "originalBodySha256": "ecb520df121e9b278906555e18645120a47489eef8eb08abf4da962cb3b30afd",
+      "migratedBodySha256": "ecb520df121e9b278906555e18645120a47489eef8eb08abf4da962cb3b30afd",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-05-01-using-excel-for-vsts-data-driven-testing.markdown",
+      "output": "src/content/blog/2006-05-01-using-excel-for-vsts-data-driven-testing.md",
+      "title": "Using Excel for VSTS Data Driven Testing",
+      "date": "2006-05-01",
+      "originalDate": "2006-05-01T00:00:00.0000000",
+      "url": "/dotnet/2006/05/01/using-excel-for-vsts-data-driven-testing.html",
+      "legacyUrls": [
+        "/dotnet/2006/04/30/using-excel-for-vsts-data-driven-testing.html"
+      ],
+      "sourceSha256": "84eba7f102a2a95d258ca9befaeca5cbc863804049f56b74943fa60ecde9877b",
+      "originalBodySha256": "7b415153399c9e36813d993d7991a27e7b406df7615efa0c50b7932997ff7d5b",
+      "migratedBodySha256": "7b415153399c9e36813d993d7991a27e7b406df7615efa0c50b7932997ff7d5b",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-06-19-you-can-be-just-like-the-government-and-record-telephone-conversations-with-tapi-3-1.markdown",
+      "output": "src/content/blog/2006-06-19-you-can-be-just-like-the-government-and-record-telephone-conversations-with-tapi-3-1.md",
+      "title": "You can be just like the government and record telephone conversations.. with TAPI 3.1",
+      "date": "2006-06-19",
+      "originalDate": "2006-06-19T00:00:00.0000000",
+      "url": "/tapi/2006/06/19/you-can-be-just-like-the-government-and-record-telephone-conversations-with-tapi-3-1.html",
+      "legacyUrls": [
+        "/tapi/2006/06/18/you-can-be-just-like-the-government-and-record-telephone-conversations-with-tapi-3-1.html"
+      ],
+      "sourceSha256": "7ee5269a7c74d2038f7656c2f654ae39fb8cbc1cb826957fe464315c294227e3",
+      "originalBodySha256": "2a87f07bce4fe07570f1f80eb8090d712ecfe1e4b293058ede45b1bf3a11d59c",
+      "migratedBodySha256": "2a87f07bce4fe07570f1f80eb8090d712ecfe1e4b293058ede45b1bf3a11d59c",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-07-17-moving-work-items-from-one-team-project-to-another.markdown",
+      "output": "src/content/blog/2006-07-17-moving-work-items-from-one-team-project-to-another.md",
+      "title": "Moving Work Items from one Team Project to another",
+      "date": "2006-07-17",
+      "originalDate": "2006-07-17T00:00:00.0000000",
+      "url": "/dotnet/2006/07/17/moving-work-items-from-one-team-project-to-another.html",
+      "legacyUrls": [
+        "/dotnet/2006/07/16/moving-work-items-from-one-team-project-to-another.html"
+      ],
+      "sourceSha256": "4732874f9d5e26e96b3888542b217bb65674588ddb6fdfdfa492e1682c2a40aa",
+      "originalBodySha256": "bbb672b5d32021753434f632273dff4509f76e9ae80c5391fe20cf1c0763dc11",
+      "migratedBodySha256": "bbb672b5d32021753434f632273dff4509f76e9ae80c5391fe20cf1c0763dc11",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-08-28-creating-tfs-work-items-programatically.markdown",
+      "output": "src/content/blog/2006-08-28-creating-tfs-work-items-programatically.md",
+      "title": "Creating TFS Work Items programatically",
+      "date": "2006-08-28",
+      "originalDate": "2006-08-28T00:00:00.0000000",
+      "url": "/dotnet/2006/08/28/creating-tfs-work-items-programatically.html",
+      "legacyUrls": [
+        "/dotnet/2006/08/27/creating-tfs-work-items-programatically.html"
+      ],
+      "sourceSha256": "ee167d52b4ebeb7b3187a51abf58a066d1e3a742fb2d4b9aa529b5856ae702ec",
+      "originalBodySha256": "410c4687beb1a68168e46a9480c7b2026aeb3124150008d780f5884f5dea221f",
+      "migratedBodySha256": "410c4687beb1a68168e46a9480c7b2026aeb3124150008d780f5884f5dea221f",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-09-01-living-in-an-os-x-world.markdown",
+      "output": "src/content/blog/2006-09-01-living-in-an-os-x-world.md",
+      "title": "Living in an OS X world",
+      "date": "2006-09-01",
+      "originalDate": "2006-09-01T00:00:00.0000000",
+      "url": "/personal/2006/09/01/living-in-an-os-x-world.html",
+      "legacyUrls": [
+        "/personal/2006/08/31/living-in-an-os-x-world.html"
+      ],
+      "sourceSha256": "6d9b7a7f39ab2174ed01511063f0ad3c33583dc2c261b6b0d340d9b4a609a079",
+      "originalBodySha256": "9c4ca5224b25f0b35b339ec382c2ce2d72b9f4b211008e6f5972a12163d54ec3",
+      "migratedBodySha256": "9c4ca5224b25f0b35b339ec382c2ce2d72b9f4b211008e6f5972a12163d54ec3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-09-01-sos-finding-the-method-bound-to-an-eventhandler-with-windbg.markdown",
+      "output": "src/content/blog/2006-09-01-sos-finding-the-method-bound-to-an-eventhandler-with-windbg.md",
+      "title": "SOS: finding the method bound to an EventHandler with WinDbg.",
+      "date": "2006-09-01",
+      "originalDate": "2006-09-01T00:00:00.0000000",
+      "url": "/dotnet/2006/09/01/sos-finding-the-method-bound-to-an-eventhandler-with-windbg.html",
+      "legacyUrls": [
+        "/dotnet/2006/08/31/sos-finding-the-method-bound-to-an-eventhandler-with-windbg.html"
+      ],
+      "sourceSha256": "a3db407125799cf82dbdb2410aeb7fd9a9ae549606e2a6609a54e7827c0bd8ca",
+      "originalBodySha256": "5457698c192f4c558000ca15ed8c49d182e03e4ec377b24c7bc05310ee0b0807",
+      "migratedBodySha256": "5457698c192f4c558000ca15ed8c49d182e03e4ec377b24c7bc05310ee0b0807",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-11-14-utilizing-tapi-from-an-asp-net-application.markdown",
+      "output": "src/content/blog/2006-11-14-utilizing-tapi-from-an-asp-net-application.md",
+      "title": "Utilizing TAPI from an ASP.NET application",
+      "date": "2006-11-14",
+      "originalDate": "2006-11-14T00:00:00.0000000",
+      "url": "/tapi/2006/11/14/utilizing-tapi-from-an-asp-net-application.html",
+      "legacyUrls": [
+        "/tapi/2006/11/13/utilizing-tapi-from-an-asp-net-application.html"
+      ],
+      "sourceSha256": "a49defac71e283dbbab1183efc0635a2bb5e091fd76c46bd02d88d333bdd922d",
+      "originalBodySha256": "ff4cd43ac2e13d62daf3465979a161cfb9597998ff28be6a6055cc49b12a01bb",
+      "migratedBodySha256": "ff4cd43ac2e13d62daf3465979a161cfb9597998ff28be6a6055cc49b12a01bb",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2006-12-08-the-mystery-of-concurrent-gc.markdown",
+      "output": "src/content/blog/2006-12-08-the-mystery-of-concurrent-gc.md",
+      "title": "The Mystery of Concurrent GC",
+      "date": "2006-12-08",
+      "originalDate": "2006-12-08T00:00:00.0000000",
+      "url": "/dotnet/2006/12/08/the-mystery-of-concurrent-gc.html",
+      "legacyUrls": [
+        "/dotnet/2006/12/07/the-mystery-of-concurrent-gc.html"
+      ],
+      "sourceSha256": "f6d690ebdf2122af09ee7059f36507ad2fbae5e6d1edd0b4ba8a9d72da4f4497",
+      "originalBodySha256": "edceb4cb940d60558f568424d820adfd74285dcfcde06af0ebc4aa44428d8ff5",
+      "migratedBodySha256": "edceb4cb940d60558f568424d820adfd74285dcfcde06af0ebc4aa44428d8ff5",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-01-17-adding-pauseresume-into-synchronizationcontext-based-components.markdown",
+      "output": "src/content/blog/2007-01-17-adding-pauseresume-into-synchronizationcontext-based-components.md",
+      "title": "Adding Pause/Resume into SynchronizationContext based components",
+      "date": "2007-01-17",
+      "originalDate": "2007-01-17T00:00:00.0000000",
+      "url": "/dotnet/2007/01/17/adding-pauseresume-into-synchronizationcontext-based-components.html",
+      "legacyUrls": [
+        "/dotnet/2007/01/16/adding-pauseresume-into-synchronizationcontext-based-components.html"
+      ],
+      "sourceSha256": "2319ae9c25fed9f1adec8515c802ff532c91c13fde6ef583850402e8e884b3f1",
+      "originalBodySha256": "084692f60af8bf2539b22aec77d6d47df3834e2a704954736abe35351e360239",
+      "migratedBodySha256": "084692f60af8bf2539b22aec77d6d47df3834e2a704954736abe35351e360239",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-01-17-it-appears-i-am-bent-on-world-domination-who-would-have-thought.markdown",
+      "output": "src/content/blog/2007-01-17-it-appears-i-am-bent-on-world-domination-who-would-have-thought.md",
+      "title": "It appears I am bent on world domination.. who would have thought?",
+      "date": "2007-01-17",
+      "originalDate": "2007-01-17T00:00:00.0000000",
+      "url": "/dotnet/2007/01/17/it-appears-i-am-bent-on-world-domination-who-would-have-thought.html",
+      "legacyUrls": [
+        "/dotnet/2007/01/16/it-appears-i-am-bent-on-world-domination-who-would-have-thought.html"
+      ],
+      "sourceSha256": "8e35f52351888106e55eb80bec7269dcd777f6ff991a5d1d0b568ba2748516b0",
+      "originalBodySha256": "9bce67afd7170938d065200c4016bf2907743fee4cfe7e56342984ffec18759d",
+      "migratedBodySha256": "9bce67afd7170938d065200c4016bf2907743fee4cfe7e56342984ffec18759d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-01-17-wpf-data-providers.markdown",
+      "output": "src/content/blog/2007-01-17-wpf-data-providers.md",
+      "title": "WPF Data Providers",
+      "date": "2007-01-17",
+      "originalDate": "2007-01-17T00:00:00.0000000",
+      "url": "/wpf/2007/01/17/wpf-data-providers.html",
+      "legacyUrls": [
+        "/wpf/2007/01/16/wpf-data-providers.html"
+      ],
+      "sourceSha256": "09b65e588fd2a77506607070da983a0ceb59637b462a21dd9469b2e0b1361ed5",
+      "originalBodySha256": "ffe2f46803a0ab4917222e6ac54f99ed4f575f0d7455f34b7ffedaaee1210213",
+      "migratedBodySha256": "ffe2f46803a0ab4917222e6ac54f99ed4f575f0d7455f34b7ffedaaee1210213",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-07-13-tsp-3-0-is-now-free.markdown",
+      "output": "src/content/blog/2007-07-13-tsp-3-0-is-now-free.md",
+      "title": "TSP++ 3.0 is now free!",
+      "date": "2007-07-13",
+      "originalDate": "2007-07-13T00:00:00.0000000",
+      "url": "/tapi/2007/07/13/tsp-3-0-is-now-free.html",
+      "legacyUrls": [
+        "/tapi/2007/07/12/tsp-3-0-is-now-free.html"
+      ],
+      "sourceSha256": "09c88a254e224954c0eb497b2582c591c61965234bf3c753195fbc20cb5e741b",
+      "originalBodySha256": "da2745526eb12696359b29d9b87b3d16a00ebd49c9c54de3065c4aae85fb36b0",
+      "migratedBodySha256": "da2745526eb12696359b29d9b87b3d16a00ebd49c9c54de3065c4aae85fb36b0",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-07-16-playing-with-vs-net-2008.markdown",
+      "output": "src/content/blog/2007-07-16-playing-with-vs-net-2008.md",
+      "title": "Playing with VS.NET 2008 ..",
+      "date": "2007-07-16",
+      "originalDate": "2007-07-16T00:00:00.0000000",
+      "url": "/dotnet/2007/07/16/playing-with-vs-net-2008.html",
+      "legacyUrls": [
+        "/dotnet/2007/07/15/playing-with-vs-net-2008.html"
+      ],
+      "sourceSha256": "88b1fa22976904a46842dd6dcc3f9b9da630ad909ef08a9b7f022a1fe3132e67",
+      "originalBodySha256": "0f75f4a60002c41fae117fde40f6b0a71da16e7ec34ec4cd71543747c735bf75",
+      "migratedBodySha256": "0f75f4a60002c41fae117fde40f6b0a71da16e7ec34ec4cd71543747c735bf75",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-07-30-fixing-svcutil-exe-for-orcas-beta-2.markdown",
+      "output": "src/content/blog/2007-07-30-fixing-svcutil-exe-for-orcas-beta-2.md",
+      "title": "Fixing SVCUTIL.EXE for Orcas Beta 2",
+      "date": "2007-07-30",
+      "originalDate": "2007-07-30T00:00:00.0000000",
+      "url": "/dotnet/2007/07/30/fixing-svcutil-exe-for-orcas-beta-2.html",
+      "legacyUrls": [
+        "/dotnet/2007/07/29/fixing-svcutil-exe-for-orcas-beta-2.html"
+      ],
+      "sourceSha256": "e055d0f80ef3417e946e6f317fbcc54e704628b6cfbd70108b0a01e03df521f5",
+      "originalBodySha256": "64a7cfd6bcca70b4b54bdb324cf88e7335476cdd235c95f3476e43671c7dcf80",
+      "migratedBodySha256": "64a7cfd6bcca70b4b54bdb324cf88e7335476cdd235c95f3476e43671c7dcf80",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-08-13-creating-a-legacy-web-service-proxy-in-visual-studio-2008.markdown",
+      "output": "src/content/blog/2007-08-13-creating-a-legacy-web-service-proxy-in-visual-studio-2008.md",
+      "title": "Creating a legacy web service proxy in Visual Studio 2008",
+      "date": "2007-08-13",
+      "originalDate": "2007-08-13T00:00:00.0000000",
+      "url": "/dotnet/2007/08/13/creating-a-legacy-web-service-proxy-in-visual-studio-2008.html",
+      "legacyUrls": [
+        "/dotnet/2007/08/12/creating-a-legacy-web-service-proxy-in-visual-studio-2008.html"
+      ],
+      "sourceSha256": "4a547800de2a23fd32623dac6b557aa6ac00ee3cb15fa6d0b284740b360e7749",
+      "originalBodySha256": "725a6df25fcb93e7a75e748b3995222dc285e3a48aebb743217f6d0be64ded71",
+      "migratedBodySha256": "725a6df25fcb93e7a75e748b3995222dc285e3a48aebb743217f6d0be64ded71",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-09-06-organizing-your-using-statements.markdown",
+      "output": "src/content/blog/2007-09-06-organizing-your-using-statements.md",
+      "title": "Organizing your using statements",
+      "date": "2007-09-06",
+      "originalDate": "2007-09-06T00:00:00.0000000",
+      "url": "/dotnet/2007/09/06/organizing-your-using-statements.html",
+      "legacyUrls": [
+        "/dotnet/2007/09/05/organizing-your-using-statements.html"
+      ],
+      "sourceSha256": "76a449ec9700314043358e40580dc0815528fc3e441426c0458168e949b4c728",
+      "originalBodySha256": "6697d6744ae1c10c370c4d4f6b27d3ef333c40c6ecc20017856ba135807059e3",
+      "migratedBodySha256": "6697d6744ae1c10c370c4d4f6b27d3ef333c40c6ecc20017856ba135807059e3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2007-12-19-christmas-comes-early-microsoft-releases-visual-studio-net-2008.markdown",
+      "output": "src/content/blog/2007-12-19-christmas-comes-early-microsoft-releases-visual-studio-net-2008.md",
+      "title": "Christmas comes early: Microsoft releases Visual Studio .NET 2008",
+      "date": "2007-12-19",
+      "originalDate": "2007-12-19T00:00:00.0000000",
+      "url": "/dotnet/2007/12/19/christmas-comes-early-microsoft-releases-visual-studio-net-2008.html",
+      "legacyUrls": [
+        "/dotnet/2007/12/18/christmas-comes-early-microsoft-releases-visual-studio-net-2008.html"
+      ],
+      "sourceSha256": "2e7432523cc573d8c85aa3dbd461fbacf9dffba352263f5759e235f8db07f2f5",
+      "originalBodySha256": "b02571c187c8bed4e27b25da779ac36b17b84ea536d6f434a7cd13864c59ad3f",
+      "migratedBodySha256": "b02571c187c8bed4e27b25da779ac36b17b84ea536d6f434a7cd13864c59ad3f",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-01-18-net-framework-source-debugging.markdown",
+      "output": "src/content/blog/2008-01-18-net-framework-source-debugging.md",
+      "title": ".NET Framework source debugging",
+      "date": "2008-01-18",
+      "originalDate": "2008-01-18T00:00:00.0000000",
+      "url": "/dotnet/2008/01/18/net-framework-source-debugging.html",
+      "legacyUrls": [
+        "/dotnet/2008/01/17/net-framework-source-debugging.html"
+      ],
+      "sourceSha256": "40827fc0960153c06bbde5f915357a51b583ce60b790fb2a0364c55a46be706c",
+      "originalBodySha256": "04b8fc579d974289b5336a0bfdcc2c6ccfc356797b10fde7973dd493556e8f33",
+      "migratedBodySha256": "04b8fc579d974289b5336a0bfdcc2c6ccfc356797b10fde7973dd493556e8f33",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-02-07-when-net-1-1-threads-are-faster-than-net-3-5.markdown",
+      "output": "src/content/blog/2008-02-07-when-net-1-1-threads-are-faster-than-net-3-5.md",
+      "title": "When .NET 1.1 threads are faster than .NET 3.5!",
+      "date": "2008-02-07",
+      "originalDate": "2008-02-07T00:00:00.0000000",
+      "url": "/dotnet/2008/02/07/when-net-1-1-threads-are-faster-than-net-3-5.html",
+      "legacyUrls": [
+        "/dotnet/2008/02/06/when-net-1-1-threads-are-faster-than-net-3-5.html"
+      ],
+      "sourceSha256": "aa3467f3cc97300d5114c525a86d6f8b78097dfc2916ace1e82106ce6d426f2f",
+      "originalBodySha256": "a878c3c18be15db2b9f4674dee4c9316632b2b4268659ec4e85cbfaa7dbe77db",
+      "migratedBodySha256": "a878c3c18be15db2b9f4674dee4c9316632b2b4268659ec4e85cbfaa7dbe77db",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-04-03-creating-popup-windows-in-xbap-applications.markdown",
+      "output": "src/content/blog/2008-04-03-creating-popup-windows-in-xbap-applications.md",
+      "title": "Creating popup windows in XBAP applications",
+      "date": "2008-04-03",
+      "originalDate": "2008-04-03T00:00:00.0000000",
+      "url": "/wpf/2008/04/03/creating-popup-windows-in-xbap-applications.html",
+      "legacyUrls": [
+        "/wpf/2008/04/02/creating-popup-windows-in-xbap-applications.html"
+      ],
+      "sourceSha256": "91bfe1381fc8c1f493357a49b010a3f7f46611e44ecccea871c46b2a9073c896",
+      "originalBodySha256": "2d30fdf8032498aa21522f3c37629763ac75aaf9fc04d6f3c5865315d26fb99e",
+      "migratedBodySha256": "2d30fdf8032498aa21522f3c37629763ac75aaf9fc04d6f3c5865315d26fb99e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-05-06-creating-extensible-applications-with-maf-system-addin.markdown",
+      "output": "src/content/blog/2008-05-06-creating-extensible-applications-with-maf-system-addin.md",
+      "title": "Creating Extensible Applications with MAF (System.AddIn)",
+      "date": "2008-05-06",
+      "originalDate": "2008-05-06T00:00:00.0000000",
+      "url": "/dotnet/2008/05/06/creating-extensible-applications-with-maf-system-addin.html",
+      "legacyUrls": [
+        "/dotnet/2008/05/05/creating-extensible-applications-with-maf-system-addin.html"
+      ],
+      "sourceSha256": "d08bf136415663a8f702c8b6d06d1a803b50d01299a3870bbb693f9ffee5c5f8",
+      "originalBodySha256": "98d547fba27b68687ae0a561e9c22321b1375b6487c43db7fffe09c8d5d6565f",
+      "migratedBodySha256": "98d547fba27b68687ae0a561e9c22321b1375b6487c43db7fffe09c8d5d6565f",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-05-13-adding-ildasm-to-vs-net-with-a-keyboard-shortcut.markdown",
+      "output": "src/content/blog/2008-05-13-adding-ildasm-to-vs-net-with-a-keyboard-shortcut.md",
+      "title": "Adding ILDasm to VS.NET with a keyboard shortcut",
+      "date": "2008-05-13",
+      "originalDate": "2008-05-13T00:00:00.0000000",
+      "url": "/dotnet/2008/05/13/adding-ildasm-to-vs-net-with-a-keyboard-shortcut.html",
+      "legacyUrls": [
+        "/dotnet/2008/05/12/adding-ildasm-to-vs-net-with-a-keyboard-shortcut.html"
+      ],
+      "sourceSha256": "de640e08a7af1d35316d05d43391f027e7725485a1a4511a0f3bb3a3f1ddc93c",
+      "originalBodySha256": "4cf4334bd60b89306c4793f663cb65514cadd5410e3784fe9e77e5ea33b35917",
+      "migratedBodySha256": "4cf4334bd60b89306c4793f663cb65514cadd5410e3784fe9e77e5ea33b35917",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-07-25-implementing-dragdrop-with-tabcontrol.markdown",
+      "output": "src/content/blog/2008-07-25-implementing-dragdrop-with-tabcontrol.md",
+      "title": "Implementing Drag/Drop with TabControl",
+      "date": "2008-07-25",
+      "originalDate": "2008-07-25T00:00:00.0000000",
+      "url": "/mvvm/2008/07/25/implementing-dragdrop-with-tabcontrol.html",
+      "legacyUrls": [
+        "/mvvm/2008/07/24/implementing-dragdrop-with-tabcontrol.html"
+      ],
+      "sourceSha256": "97f256cf180155a6716054b76b9fcbb9254ef49ec66aceaa4e235d7698e8d188",
+      "originalBodySha256": "aef47a72310fefdf5f7e10daa65fa43b6952326b92b8dce6305c4772b09c956e",
+      "migratedBodySha256": "aef47a72310fefdf5f7e10daa65fa43b6952326b92b8dce6305c4772b09c956e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-08-25-possibly-better-validations-in-wpf.markdown",
+      "output": "src/content/blog/2008-08-25-possibly-better-validations-in-wpf.md",
+      "title": "(Possibly) better validations in WPF",
+      "date": "2008-08-25",
+      "originalDate": "2008-08-25T00:00:00.0000000",
+      "url": "/wpf/2008/08/25/possibly-better-validations-in-wpf.html",
+      "legacyUrls": [
+        "/wpf/2008/08/24/possibly-better-validations-in-wpf.html"
+      ],
+      "sourceSha256": "35b50afa16271e486403d355b41fe8ffe69b8cf1325f909a39460d284949dbbd",
+      "originalBodySha256": "4361bd772e35381e44ea76dd8dc5ba26b35b493634583099d4ff8260fd30479d",
+      "migratedBodySha256": "4361bd772e35381e44ea76dd8dc5ba26b35b493634583099d4ff8260fd30479d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-09-01-focusing-on-wpf-how-to-deal-with-focus-in-the-wpf-world.markdown",
+      "output": "src/content/blog/2008-09-01-focusing-on-wpf-how-to-deal-with-focus-in-the-wpf-world.md",
+      "title": "Focusing on WPF:  How to deal with Focus() in the WPF world",
+      "date": "2008-09-01",
+      "originalDate": "2008-09-01T00:00:00.0000000",
+      "url": "/wpf/2008/09/01/focusing-on-wpf-how-to-deal-with-focus-in-the-wpf-world.html",
+      "legacyUrls": [
+        "/wpf/2008/08/31/focusing-on-wpf-how-to-deal-with-focus-in-the-wpf-world.html"
+      ],
+      "sourceSha256": "6eeeced7ec31e24cfc20a8457dafb562bf7152e54672cd74f3f1ed1d40f4cd9a",
+      "originalBodySha256": "4010a163652384162b54dcbafee303610972e8ccee6e71829530193caee00584",
+      "migratedBodySha256": "ef734bbcbc76078555f5f38f2f4cbcdb9b6c5294a607a06d77e40e7146b1f4f2",
+      "transformations": [
+        "links:resolve-relative-post-url",
+        "links:resolve-relative-post-url",
+        "links:resolve-relative-post-url"
+      ]
+    },
+    {
+      "source": "_posts/2008-09-02-part-1-its-basically-focus.markdown",
+      "output": "src/content/blog/2008-09-02-part-1-its-basically-focus.md",
+      "title": "Part 1: It's Basically Focus",
+      "date": "2008-09-02",
+      "originalDate": "2008-09-02T00:00:00.0000000",
+      "url": "/dotnet/2008/09/02/part-1-its-basically-focus.html",
+      "legacyUrls": [
+        "/dotnet/2008/09/01/part-1-its-basically-focus.html"
+      ],
+      "sourceSha256": "19c8460434aa6c09b448d9c5a854e2c1a7f1160f9629792ef1704dc48dcd74bb",
+      "originalBodySha256": "a145e27c88678c0557ed18234065e11473488d61a1527e12f1241c173d077397",
+      "migratedBodySha256": "a145e27c88678c0557ed18234065e11473488d61a1527e12f1241c173d077397",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-09-04-part-2-changing-wpf-focus-in-code.markdown",
+      "output": "src/content/blog/2008-09-04-part-2-changing-wpf-focus-in-code.md",
+      "title": "Part 2: Changing WPF focus in code",
+      "date": "2008-09-04",
+      "originalDate": "2008-09-04T00:00:00.0000000",
+      "url": "/wpf/2008/09/04/part-2-changing-wpf-focus-in-code.html",
+      "legacyUrls": [
+        "/wpf/2008/09/03/part-2-changing-wpf-focus-in-code.html"
+      ],
+      "sourceSha256": "b2a495128a98d5359155597c740d9c2d6e913d2e44a57b0ff26a5ed44c1092ea",
+      "originalBodySha256": "94c5240dc598c50600a65a850fe3cb124d55e2e76cd8b63dedc740c0aee291cd",
+      "migratedBodySha256": "94c5240dc598c50600a65a850fe3cb124d55e2e76cd8b63dedc740c0aee291cd",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-09-12-part-3-shifting-focus-to-the-first-available-element-in-wpf.markdown",
+      "output": "src/content/blog/2008-09-12-part-3-shifting-focus-to-the-first-available-element-in-wpf.md",
+      "title": "Part 3: Shifting focus to the first available element in WPF",
+      "date": "2008-09-12",
+      "originalDate": "2008-09-12T00:00:00.0000000",
+      "url": "/wpf/2008/09/12/part-3-shifting-focus-to-the-first-available-element-in-wpf.html",
+      "legacyUrls": [
+        "/wpf/2008/09/11/part-3-shifting-focus-to-the-first-available-element-in-wpf.html"
+      ],
+      "sourceSha256": "23f75ce50a4d03a0aed9c2307617399f3aef6b0f60c8b2f0c92add3bc981b3da",
+      "originalBodySha256": "8357542c226c1bbed99bd0b796df248252fd0141cf032cd1a72571f9f5676c65",
+      "migratedBodySha256": "8357542c226c1bbed99bd0b796df248252fd0141cf032cd1a72571f9f5676c65",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-09-13-outlined-text-in-wpf.markdown",
+      "output": "src/content/blog/2008-09-13-outlined-text-in-wpf.md",
+      "title": "Outlined Text in WPF",
+      "date": "2008-09-13",
+      "originalDate": "2008-09-13T00:00:00.0000000",
+      "url": "/wpf/2008/09/13/outlined-text-in-wpf.html",
+      "legacyUrls": [
+        "/wpf/2008/09/12/outlined-text-in-wpf.html"
+      ],
+      "sourceSha256": "89116bea20f12b1a38b94d5eb8e77905de76942bcd01332ac9231b3a6b7fec22",
+      "originalBodySha256": "d3be47cff09f7e8e0eb0b431eab9d43c2bd04312e21dbc6ff1ec061fa8815f92",
+      "migratedBodySha256": "d3be47cff09f7e8e0eb0b431eab9d43c2bd04312e21dbc6ff1ec061fa8815f92",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-11-12-debugging-wpf-with-vs2010.markdown",
+      "output": "src/content/blog/2008-11-12-debugging-wpf-with-vs2010.md",
+      "title": "Debugging WPF with VS2010",
+      "date": "2008-11-12",
+      "originalDate": "2008-11-12T00:00:00.0000000",
+      "url": "/wpf/2008/11/12/debugging-wpf-with-vs2010.html",
+      "legacyUrls": [
+        "/wpf/2008/11/11/debugging-wpf-with-vs2010.html"
+      ],
+      "sourceSha256": "3e7f8cacf327e7436736161b04342592b7d3d9c78c8a63ce07162381aa528742",
+      "originalBodySha256": "4d73c439a0020bd91f844c63402f8553ee3dcb36f087d65d2b0a9c855862be29",
+      "migratedBodySha256": "4d73c439a0020bd91f844c63402f8553ee3dcb36f087d65d2b0a9c855862be29",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2008-11-13-using-the-implicitstylemanager-with-headered-controls.markdown",
+      "output": "src/content/blog/2008-11-13-using-the-implicitstylemanager-with-headered-controls.md",
+      "title": "Using the ImplicitStyleManager with Headered controls",
+      "date": "2008-11-13",
+      "originalDate": "2008-11-13T00:00:00.0000000",
+      "url": "/mvvm/2008/11/13/using-the-implicitstylemanager-with-headered-controls.html",
+      "legacyUrls": [
+        "/mvvm/2008/11/12/using-the-implicitstylemanager-with-headered-controls.html"
+      ],
+      "sourceSha256": "a9a9cca76a840edf50d91fcc52f7e7b39ed8a7e764d0e45acc9034e11b83e621",
+      "originalBodySha256": "be9f121e2ac53019fb0215639b5d737f95c13a2c8d47b8e6581ee2f9df209760",
+      "migratedBodySha256": "be9f121e2ac53019fb0215639b5d737f95c13a2c8d47b8e6581ee2f9df209760",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-01-29-its-been-such-a-long-time-wpf-windows-7.markdown",
+      "output": "src/content/blog/2009-01-29-its-been-such-a-long-time-wpf-windows-7.md",
+      "title": "It's been such a long time.. [WPF + Windows 7]",
+      "date": "2009-01-29",
+      "originalDate": "2009-01-29T00:00:00.0000000",
+      "url": "/wpf/2009/01/29/its-been-such-a-long-time-wpf-windows-7.html",
+      "legacyUrls": [
+        "/wpf/2009/01/28/its-been-such-a-long-time-wpf-windows-7.html"
+      ],
+      "sourceSha256": "14e4d9c41cbc980eef23cf1f0b6ac53d88544922b77878f8c394a12083d30408",
+      "originalBodySha256": "0514c2f64fa50f6617c4efdabede902de3e304dbf645e9e24cb52a8293eba7d6",
+      "migratedBodySha256": "0514c2f64fa50f6617c4efdabede902de3e304dbf645e9e24cb52a8293eba7d6",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-02-24-adding-nas-folders-to-windows-7-libraries.markdown",
+      "output": "src/content/blog/2009-02-24-adding-nas-folders-to-windows-7-libraries.md",
+      "title": "Adding NAS folders to Windows 7 libraries",
+      "date": "2009-02-24",
+      "originalDate": "2009-02-24T00:00:00.0000000",
+      "url": "/personal/2009/02/24/adding-nas-folders-to-windows-7-libraries.html",
+      "legacyUrls": [
+        "/personal/2009/02/23/adding-nas-folders-to-windows-7-libraries.html"
+      ],
+      "sourceSha256": "1c0149f15ce84b621dd46728ef0e0ccc3168c7d7d47f3823194948bb746935c7",
+      "originalBodySha256": "8d79702b83c019a94f0e8a1b84cbe5a66e2597836390d76d25d09574b47eb8c5",
+      "migratedBodySha256": "8d79702b83c019a94f0e8a1b84cbe5a66e2597836390d76d25d09574b47eb8c5",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-03-05-linq-is-just-freaking-cool.markdown",
+      "output": "src/content/blog/2009-03-05-linq-is-just-freaking-cool.md",
+      "title": "LINQ is just freaking cool",
+      "date": "2009-03-05",
+      "originalDate": "2009-03-05T00:00:00.0000000",
+      "url": "/dotnet/2009/03/05/linq-is-just-freaking-cool.html",
+      "legacyUrls": [
+        "/dotnet/2009/03/04/linq-is-just-freaking-cool.html"
+      ],
+      "sourceSha256": "93ae7f0dbd23f0f1489cf14957dc5f1058b7814dd770a714636e6479652785b1",
+      "originalBodySha256": "c2606de8a9f0baf7ab12180158861d2280636f2f99d0ddcf856b0645c0edc6fb",
+      "migratedBodySha256": "c2606de8a9f0baf7ab12180158861d2280636f2f99d0ddcf856b0645c0edc6fb",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-04-01-adding-to-an-observablecollection-from-a-background-thread.markdown",
+      "output": "src/content/blog/2009-04-01-adding-to-an-observablecollection-from-a-background-thread.md",
+      "title": "Adding to an ObservableCollection from a background thread",
+      "date": "2009-04-01",
+      "originalDate": "2009-04-01T00:00:00.0000000",
+      "url": "/dotnet/2009/04/01/adding-to-an-observablecollection-from-a-background-thread.html",
+      "legacyUrls": [
+        "/dotnet/2009/03/31/adding-to-an-observablecollection-from-a-background-thread.html"
+      ],
+      "sourceSha256": "4b7ede911d39f9d1755dde020c00507df48a1a65fbcdd1ee99b85f7b26d7ed81",
+      "originalBodySha256": "21b9bac09950b56efc338b2acba31cfc2a8b36f50de69beca16fea05052e5dbb",
+      "migratedBodySha256": "21b9bac09950b56efc338b2acba31cfc2a8b36f50de69beca16fea05052e5dbb",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-04-17-wpf-mvvm-helper-library-wpf-mvvm-testability.markdown",
+      "output": "src/content/blog/2009-04-17-wpf-mvvm-helper-library-wpf-mvvm-testability.md",
+      "title": "WPF MVVM Helper Library (WPF + MVVM = testability)",
+      "date": "2009-04-17",
+      "originalDate": "2009-04-17T00:00:00.0000000",
+      "url": "/mvvm/2009/04/17/wpf-mvvm-helper-library-wpf-mvvm-testability.html",
+      "legacyUrls": [
+        "/mvvm/2009/04/16/wpf-mvvm-helper-library-wpf-mvvm-testability.html"
+      ],
+      "sourceSha256": "1a1b5ad4790bde86fbd12bf0794e018733b0ef2c7a12ed45e8e903cc11000340",
+      "originalBodySha256": "6672dd59d6ee1cfaefd812539428fc1a435c070ffdb3760247db59eee86faa98",
+      "migratedBodySha256": "6672dd59d6ee1cfaefd812539428fc1a435c070ffdb3760247db59eee86faa98",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-04-21-more-mvvm-love.markdown",
+      "output": "src/content/blog/2009-04-21-more-mvvm-love.md",
+      "title": "More MVVM love",
+      "date": "2009-04-21",
+      "originalDate": "2009-04-21T00:00:00.0000000",
+      "url": "/mvvm/2009/04/21/more-mvvm-love.html",
+      "legacyUrls": [
+        "/mvvm/2009/04/20/more-mvvm-love.html"
+      ],
+      "sourceSha256": "36ba33b3052c62a3b015853c93a259e422c079da036b625d3ae45b00b71c7ef2",
+      "originalBodySha256": "d6f1079b4fb496b59327a22a4b5d0c8130b4e3a97da27b674898628595039d03",
+      "migratedBodySha256": "d6f1079b4fb496b59327a22a4b5d0c8130b4e3a97da27b674898628595039d03",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-04-21-using-mvvm-with-menus-in-wpf.markdown",
+      "output": "src/content/blog/2009-04-21-using-mvvm-with-menus-in-wpf.md",
+      "title": "Using MVVM with Menus in WPF",
+      "date": "2009-04-21",
+      "originalDate": "2009-04-21T00:00:00.0000000",
+      "url": "/mvvm/2009/04/21/using-mvvm-with-menus-in-wpf.html",
+      "legacyUrls": [
+        "/mvvm/2009/04/20/using-mvvm-with-menus-in-wpf.html"
+      ],
+      "sourceSha256": "9f315752997517ac8f0e02dd60e405f1a640234eef50b88df9cee394db7fd963",
+      "originalBodySha256": "923feacf889e07698481d5d393c49af2e28023aa95c7cf225c96ac6f93d57dff",
+      "migratedBodySha256": "923feacf889e07698481d5d393c49af2e28023aa95c7cf225c96ac6f93d57dff",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-04-29-menus-and-mvvm-2.markdown",
+      "output": "src/content/blog/2009-04-29-menus-and-mvvm-2.md",
+      "title": "Menus and MVVM (2)",
+      "date": "2009-04-29",
+      "originalDate": "2009-04-29T00:00:00.0000000",
+      "url": "/mvvm/2009/04/29/menus-and-mvvm-2.html",
+      "legacyUrls": [
+        "/mvvm/2009/04/28/menus-and-mvvm-2.html"
+      ],
+      "sourceSha256": "7c7d1410025db18bc03c92dfa89bffceb402e07f59105b9661baa30176febb06",
+      "originalBodySha256": "db21ed1cd3b8a2e59f160db437440c8d9f35baaf920688939b2b7b65df30a21f",
+      "migratedBodySha256": "db21ed1cd3b8a2e59f160db437440c8d9f35baaf920688939b2b7b65df30a21f",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-07-06-rcat-1-0-beta-is-online.markdown",
+      "output": "src/content/blog/2009-07-06-rcat-1-0-beta-is-online.md",
+      "title": "rCAT 1.0 beta is online",
+      "date": "2009-07-06",
+      "originalDate": "2009-07-06T00:00:00.0000000",
+      "url": "/bio/2009/07/06/rcat-1-0-beta-is-online.html",
+      "legacyUrls": [
+        "/bio/2009/07/05/rcat-1-0-beta-is-online.html"
+      ],
+      "sourceSha256": "e1a0a413b62d2298af55d82f4a47d877164124b5b62ad3a7db2bf053984acb12",
+      "originalBodySha256": "16aed31b7bcb00f8f9499f767df10f68b079228008caebcb50858da0d46f5ba8",
+      "migratedBodySha256": "16aed31b7bcb00f8f9499f767df10f68b079228008caebcb50858da0d46f5ba8",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-07-24-playing-with-wpf-behaviors-a-watermarktext-behavior.markdown",
+      "output": "src/content/blog/2009-07-24-playing-with-wpf-behaviors-a-watermarktext-behavior.md",
+      "title": "Playing with WPF Behaviors - a WatermarkText behavior",
+      "date": "2009-07-24",
+      "originalDate": "2009-07-24T00:00:00.0000000",
+      "url": "/mvvm/2009/07/24/playing-with-wpf-behaviors-a-watermarktext-behavior.html",
+      "legacyUrls": [
+        "/mvvm/2009/07/23/playing-with-wpf-behaviors-a-watermarktext-behavior.html"
+      ],
+      "sourceSha256": "e27c8828ffd58fa1fc21774cc41fbd15187f0fb9ec5b5fb389f6d34eb2220665",
+      "originalBodySha256": "e7f4abff1b4370611fa2e7fb19481a2d49c9944f166562506c9fc4927d4fdc8e",
+      "migratedBodySha256": "e7f4abff1b4370611fa2e7fb19481a2d49c9944f166562506c9fc4927d4fdc8e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-08-03-using-rx-linq-to-events-with-wpf.markdown",
+      "output": "src/content/blog/2009-08-03-using-rx-linq-to-events-with-wpf.md",
+      "title": "Using Rx (Linq to Events) with WPF",
+      "date": "2009-08-03",
+      "originalDate": "2009-08-03T00:00:00.0000000",
+      "url": "/wpf/2009/08/03/using-rx-linq-to-events-with-wpf.html",
+      "legacyUrls": [
+        "/wpf/2009/08/02/using-rx-linq-to-events-with-wpf.html"
+      ],
+      "sourceSha256": "5f8396ca5f484176e68ff4e1d79e6b651c04f898191ac59547bab850b38d17bb",
+      "originalBodySha256": "08c3b7a2b03af0739fcc69f58d452ba1e784f9b3054d6aa445ccd5138404da51",
+      "migratedBodySha256": "08c3b7a2b03af0739fcc69f58d452ba1e784f9b3054d6aa445ccd5138404da51",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-08-04-mvvm-helpers-v1-03.markdown",
+      "output": "src/content/blog/2009-08-04-mvvm-helpers-v1-03.md",
+      "title": "MVVM Helpers v1.03",
+      "date": "2009-08-04",
+      "originalDate": "2009-08-04T00:00:00.0000000",
+      "url": "/mvvm/2009/08/04/mvvm-helpers-v1-03.html",
+      "legacyUrls": [
+        "/mvvm/2009/08/03/mvvm-helpers-v1-03.html"
+      ],
+      "sourceSha256": "37b87a38b3b1d354f2dd0a90cc6af85328f5bca4a40d45f0736258243925c8f1",
+      "originalBodySha256": "abb24119a60d3714ddbcf055adcfeb187e2b6dcdaabe3c0b94630bd75ba1def4",
+      "migratedBodySha256": "abb24119a60d3714ddbcf055adcfeb187e2b6dcdaabe3c0b94630bd75ba1def4",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-08-11-correcting-the-wpf-themes.markdown",
+      "output": "src/content/blog/2009-08-11-correcting-the-wpf-themes.md",
+      "title": "Correcting the WPF Themes",
+      "date": "2009-08-11",
+      "originalDate": "2009-08-11T00:00:00.0000000",
+      "url": "/wpf/2009/08/11/correcting-the-wpf-themes.html",
+      "legacyUrls": [
+        "/wpf/2009/08/10/correcting-the-wpf-themes.html"
+      ],
+      "sourceSha256": "75a69f30dfa3d64ea798fcec4c957d129321f6491fadae0b38b7d72b1a1ea962",
+      "originalBodySha256": "cfe5f0dbc17f27b6f61cdec65127c7847e635a016d2f86d8e66d226ab6a1a140",
+      "migratedBodySha256": "cfe5f0dbc17f27b6f61cdec65127c7847e635a016d2f86d8e66d226ab6a1a140",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2009-08-11-deferred-bindings-in-wpf-ala-deferred-scrolling.markdown",
+      "output": "src/content/blog/2009-08-11-deferred-bindings-in-wpf-ala-deferred-scrolling.md",
+      "title": "Deferred bindings in WPF (ala Deferred Scrolling)",
+      "date": "2009-08-11",
+      "originalDate": "2009-08-11T00:00:00.0000000",
+      "url": "/wpf/2009/08/11/deferred-bindings-in-wpf-ala-deferred-scrolling.html",
+      "legacyUrls": [
+        "/wpf/2009/08/10/deferred-bindings-in-wpf-ala-deferred-scrolling.html"
+      ],
+      "sourceSha256": "d63e8ea55eba86c4523626950f73c19a06dc2c5cef59b04634a1df245638b9a7",
+      "originalBodySha256": "0640c181e186d46880aed5617e673968743a751a9d4d288d638f8234c8981b57",
+      "migratedBodySha256": "0640c181e186d46880aed5617e673968743a751a9d4d288d638f8234c8981b57",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-20-mvvm-helpers-1-05.markdown",
+      "output": "src/content/blog/2010-01-20-mvvm-helpers-1-05.md",
+      "title": "MVVM Helpers 1.05",
+      "date": "2010-01-20",
+      "originalDate": "2010-01-20T00:00:00.0000000",
+      "url": "/mvvm/2010/01/20/mvvm-helpers-1-05.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/19/mvvm-helpers-1-05.html"
+      ],
+      "sourceSha256": "af79b00b06c3c1cb06af2576af574ea1f55e7699f823d11af6a23d8371de0c9a",
+      "originalBodySha256": "f90590ec266ef1ae98aa467b3f6aec7c92341edc12a155ddd8e81d97ff3f091f",
+      "migratedBodySha256": "f90590ec266ef1ae98aa467b3f6aec7c92341edc12a155ddd8e81d97ff3f091f",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-20-mvvm-helpers-project-template.markdown",
+      "output": "src/content/blog/2010-01-20-mvvm-helpers-project-template.md",
+      "title": "MVVM Helpers Project Template",
+      "date": "2010-01-20",
+      "originalDate": "2010-01-20T00:00:00.0000000",
+      "url": "/mvvm/2010/01/20/mvvm-helpers-project-template.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/19/mvvm-helpers-project-template.html"
+      ],
+      "sourceSha256": "e283ff0b4197a219cd024398dd64c0b5496314abfdeff3f2f85b4d9fa357f9ca",
+      "originalBodySha256": "16b4fccdf02886db015ddda4e659262b01dd54bbbd121642ffcc06d2bb02a8de",
+      "migratedBodySha256": "16b4fccdf02886db015ddda4e659262b01dd54bbbd121642ffcc06d2bb02a8de",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-22-mvvm-views-and-viewmodels.markdown",
+      "output": "src/content/blog/2010-01-22-mvvm-views-and-viewmodels.md",
+      "title": "MVVM: Views and ViewModels",
+      "date": "2010-01-22",
+      "originalDate": "2010-01-22T00:00:00.0000000",
+      "url": "/mvvm/2010/01/22/mvvm-views-and-viewmodels.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/21/mvvm-views-and-viewmodels.html"
+      ],
+      "sourceSha256": "74fbd73806760acc80fef80adc05c04469705fcc825812622c6ec36145980334",
+      "originalBodySha256": "e1fb316c6cc163c850e4d1da30474a64e456b5b1be5eec1221a26793fb699749",
+      "migratedBodySha256": "e1fb316c6cc163c850e4d1da30474a64e456b5b1be5eec1221a26793fb699749",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-27-mvvm-service-locator.markdown",
+      "output": "src/content/blog/2010-01-27-mvvm-service-locator.md",
+      "title": "MVVM: Service Locator",
+      "date": "2010-01-27",
+      "originalDate": "2010-01-27T00:00:00.0000000",
+      "url": "/mvvm/2010/01/27/mvvm-service-locator.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/26/mvvm-service-locator.html"
+      ],
+      "sourceSha256": "909ac10c5bcda9ec9ee6bd6316c9fd4f5d38e7880c82619a5145d85c72c561a9",
+      "originalBodySha256": "72f225179b3e4b654a82deeecdb639c8803a9f624cc934a3e0b36ca7662d7ead",
+      "migratedBodySha256": "72f225179b3e4b654a82deeecdb639c8803a9f624cc934a3e0b36ca7662d7ead",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-28-mvvm-rename-treeview-nodes.markdown",
+      "output": "src/content/blog/2010-01-28-mvvm-rename-treeview-nodes.md",
+      "title": "MVVM: Rename TreeView nodes",
+      "date": "2010-01-28",
+      "originalDate": "2010-01-28T00:00:00.0000000",
+      "url": "/mvvm/2010/01/28/mvvm-rename-treeview-nodes.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/27/mvvm-rename-treeview-nodes.html"
+      ],
+      "sourceSha256": "fa544ed5daad13062a651d22a85655947889479cf3d573284faa3da0cbf9c2d3",
+      "originalBodySha256": "9dcf729752e3a621cd706ecc01eb1e7b94c74d24633a5999103f958ba1f67a54",
+      "migratedBodySha256": "9dcf729752e3a621cd706ecc01eb1e7b94c74d24633a5999103f958ba1f67a54",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-28-rcat-2-0-is-online-3-0-is-coming.markdown",
+      "output": "src/content/blog/2010-01-28-rcat-2-0-is-online-3-0-is-coming.md",
+      "title": "rCAT 2.0 is online, 3.0 is coming",
+      "date": "2010-01-28",
+      "originalDate": "2010-01-28T00:00:00.0000000",
+      "url": "/bio/2010/01/28/rcat-2-0-is-online-3-0-is-coming.html",
+      "legacyUrls": [
+        "/bio/2010/01/27/rcat-2-0-is-online-3-0-is-coming.html"
+      ],
+      "sourceSha256": "551f7f2b31f975af4ab4b7422bc1a43f8345021c2da9af1d89a8903d17770017",
+      "originalBodySha256": "0147d2c743c36898b1130fcf1f3c1a76fc7b1b9626e5023429531f66e2d25c1e",
+      "migratedBodySha256": "0147d2c743c36898b1130fcf1f3c1a76fc7b1b9626e5023429531f66e2d25c1e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-01-29-mvvm-binding-radiobutton-groups.markdown",
+      "output": "src/content/blog/2010-01-29-mvvm-binding-radiobutton-groups.md",
+      "title": "MVVM: Binding RadioButton groups",
+      "date": "2010-01-29",
+      "originalDate": "2010-01-29T00:00:00.0000000",
+      "url": "/mvvm/2010/01/29/mvvm-binding-radiobutton-groups.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/28/mvvm-binding-radiobutton-groups.html"
+      ],
+      "sourceSha256": "680b396dc029fea96b7cd10dee0a01e480e5588eed19d8ebeed0e25b07017fd0",
+      "originalBodySha256": "4542574dbb588526329d61101b6ea9cb844f3a966bc42048dd3fe452b2758526",
+      "migratedBodySha256": "71399e8b47ac8c77005b5384c49c322cab312d272d8089485c98245badc51f4e",
+      "transformations": [
+        "formatting:separate-attached-closing-fence"
+      ]
+    },
+    {
+      "source": "_posts/2010-02-01-mvvm-introducing-the-message-visualizers.markdown",
+      "output": "src/content/blog/2010-02-01-mvvm-introducing-the-message-visualizers.md",
+      "title": "MVVM: Introducing the message visualizers",
+      "date": "2010-02-01",
+      "originalDate": "2010-02-01T00:00:00.0000000",
+      "url": "/mvvm/2010/02/01/mvvm-introducing-the-message-visualizers.html",
+      "legacyUrls": [
+        "/mvvm/2010/01/31/mvvm-introducing-the-message-visualizers.html"
+      ],
+      "sourceSha256": "3ff28e2d2cf9cfdb4af6ea99df6afa1c94717a8bdc8b6014fb219f344660c7d0",
+      "originalBodySha256": "a3bd43ddcb7d6ebda3fd2024357c58b962325355c6bee89a28f07fecfa119f25",
+      "migratedBodySha256": "a3bd43ddcb7d6ebda3fd2024357c58b962325355c6bee89a28f07fecfa119f25",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-02-05-blend-behaviors-in-styles-dragpositionbehavior.markdown",
+      "output": "src/content/blog/2010-02-05-blend-behaviors-in-styles-dragpositionbehavior.md",
+      "title": "Blend Behaviors in Styles: DragPositionBehavior",
+      "date": "2010-02-05",
+      "originalDate": "2010-02-05T00:00:00.0000000",
+      "url": "/mvvm/2010/02/05/blend-behaviors-in-styles-dragpositionbehavior.html",
+      "legacyUrls": [
+        "/mvvm/2010/02/04/blend-behaviors-in-styles-dragpositionbehavior.html"
+      ],
+      "sourceSha256": "a0a2961617eab7190a7c127b8dcb0befb5c6fb9905fd2823b07acd1f81bdca73",
+      "originalBodySha256": "1c3c9e5c014f9f304097905be403a34cbbd7f712c0281b3791e9653381a5561b",
+      "migratedBodySha256": "1c3c9e5c014f9f304097905be403a34cbbd7f712c0281b3791e9653381a5561b",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-02-05-mvvm-iuivisualizer-and-event-management-with-behaviors.markdown",
+      "output": "src/content/blog/2010-02-05-mvvm-iuivisualizer-and-event-management-with-behaviors.md",
+      "title": "MVVM: IUIVisualizer and event management with behaviors",
+      "date": "2010-02-05",
+      "originalDate": "2010-02-05T00:00:00.0000000",
+      "url": "/mvvm/2010/02/05/mvvm-iuivisualizer-and-event-management-with-behaviors.html",
+      "legacyUrls": [
+        "/mvvm/2010/02/04/mvvm-iuivisualizer-and-event-management-with-behaviors.html"
+      ],
+      "sourceSha256": "301c7d6f5f6ebeda5ea6e430767513a50d202744360fcafad385b9170a9282bb",
+      "originalBodySha256": "808de7b3392324a0a67aefc67001e14f20ec2a46e3006495f15d7e71a95939ab",
+      "migratedBodySha256": "808de7b3392324a0a67aefc67001e14f20ec2a46e3006495f15d7e71a95939ab",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-03-22-removing-the-close-button-on-a-wpf-window.markdown",
+      "output": "src/content/blog/2010-03-22-removing-the-close-button-on-a-wpf-window.md",
+      "title": "Removing the Close Button on a WPF window",
+      "date": "2010-03-22",
+      "originalDate": "2010-03-22T00:00:00.0000000",
+      "url": "/wpf/2010/03/22/removing-the-close-button-on-a-wpf-window.html",
+      "legacyUrls": [
+        "/wpf/2010/03/21/removing-the-close-button-on-a-wpf-window.html"
+      ],
+      "sourceSha256": "f9b412a3a8ef599b2c28bd01ebc3525b29f4d87fec14a1f40be5b9c78287c356",
+      "originalBodySha256": "cc94756c7a09a35ba3c4d3c6b4f5d54b260a16f4fe2000a327f2f7a06b0b6b30",
+      "migratedBodySha256": "cc94756c7a09a35ba3c4d3c6b4f5d54b260a16f4fe2000a327f2f7a06b0b6b30",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2010-04-16-mvvm-helpers-2-0-is-live.markdown",
+      "output": "src/content/blog/2010-04-16-mvvm-helpers-2-0-is-live.md",
+      "title": "MVVM Helpers 2.0 is live",
+      "date": "2010-04-16",
+      "originalDate": "2010-04-16T00:00:00.0000000",
+      "url": "/mvvm/2010/04/16/mvvm-helpers-2-0-is-live.html",
+      "legacyUrls": [
+        "/mvvm/2010/04/15/mvvm-helpers-2-0-is-live.html"
+      ],
+      "sourceSha256": "8a3e7de1b39d0e4e30b0d69ee1dbb5f7cde40efcb78b58c1f518c9741eb09ec6",
+      "originalBodySha256": "35c731116836845158b287fecbe8ba15e202e76c733ff1f8ae348eaee93f896b",
+      "migratedBodySha256": "35c731116836845158b287fecbe8ba15e202e76c733ff1f8ae348eaee93f896b",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-02-22-using-the-message-mediator-service-in-mvvm-helpers.markdown",
+      "output": "src/content/blog/2011-02-22-using-the-message-mediator-service-in-mvvm-helpers.md",
+      "title": "Using the Message Mediator Service in MVVM Helpers",
+      "date": "2011-02-22",
+      "originalDate": "2011-02-22T00:00:00.0000000",
+      "url": "/mvvm/2011/02/22/using-the-message-mediator-service-in-mvvm-helpers.html",
+      "legacyUrls": [
+        "/mvvm/2011/02/21/using-the-message-mediator-service-in-mvvm-helpers.html"
+      ],
+      "sourceSha256": "9caeee3e0882c78165738f40d01bc6b3bea7f14a4b28501cfed98489ea88248a",
+      "originalBodySha256": "da646f79a4d11afcc6eb7f21147bf97722e7c4afd2d95a2a85a445f785e6bf49",
+      "migratedBodySha256": "da646f79a4d11afcc6eb7f21147bf97722e7c4afd2d95a2a85a445f785e6bf49",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-03-09-replacing-services-in-mvvm-helpers.markdown",
+      "output": "src/content/blog/2011-03-09-replacing-services-in-mvvm-helpers.md",
+      "title": "Replacing Services in MVVM Helpers",
+      "date": "2011-03-09",
+      "originalDate": "2011-03-09T00:00:00.0000000",
+      "url": "/mvvm/2011/03/09/replacing-services-in-mvvm-helpers.html",
+      "legacyUrls": [
+        "/mvvm/2011/03/08/replacing-services-in-mvvm-helpers.html"
+      ],
+      "sourceSha256": "01182eda588a94f6bd3dba73273f4d91a7a0eca7485cc91c025527c98129b3be",
+      "originalBodySha256": "d7f51900fb0f654d996e98e3de29557e082604a7b60274d8c909e917091c17ce",
+      "migratedBodySha256": "d7f51900fb0f654d996e98e3de29557e082604a7b60274d8c909e917091c17ce",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-03-09-unit-testing-with-services-in-mvvm-helpers.markdown",
+      "output": "src/content/blog/2011-03-09-unit-testing-with-services-in-mvvm-helpers.md",
+      "title": "Unit Testing with services in MVVM Helpers",
+      "date": "2011-03-09",
+      "originalDate": "2011-03-09T00:00:00.0000000",
+      "url": "/mvvm/2011/03/09/unit-testing-with-services-in-mvvm-helpers.html",
+      "legacyUrls": [
+        "/mvvm/2011/03/08/unit-testing-with-services-in-mvvm-helpers.html"
+      ],
+      "sourceSha256": "1e0322a3b1516a42cc81db4e48056d9ba445822131a1fab4fa34e67f536b2ee6",
+      "originalBodySha256": "de23b849af263a72b80fcaba6d7e2e5cdc47ed826c5d32c4aa39230aa781b4d3",
+      "migratedBodySha256": "de23b849af263a72b80fcaba6d7e2e5cdc47ed826c5d32c4aa39230aa781b4d3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-03-15-microsoft-biology-foundation-mbf-demos-from-the-workshop-at-microsoft-3-11-2011.markdown",
+      "output": "src/content/blog/2011-03-15-microsoft-biology-foundation-mbf-demos-from-the-workshop-at-microsoft-3-11-2011.md",
+      "title": "Microsoft Biology Foundation (MBF) demos from the workshop at Microsoft (3-11-2011)",
+      "date": "2011-03-15",
+      "originalDate": "2011-03-15T00:00:00.0000000",
+      "url": "/bio/2011/03/15/microsoft-biology-foundation-mbf-demos-from-the-workshop-at-microsoft-3-11-2011.html",
+      "legacyUrls": [
+        "/bio/2011/03/14/microsoft-biology-foundation-mbf-demos-from-the-workshop-at-microsoft-3-11-2011.html"
+      ],
+      "sourceSha256": "722049c13346b9989f2edf6c8e439f8e35b23f9d91826f65b3d46bb4dd6149e6",
+      "originalBodySha256": "21a53e14bf9fd95c69ad5b8fac36e81be467633a0046b0ac5dd823cdc621a5cc",
+      "migratedBodySha256": "21a53e14bf9fd95c69ad5b8fac36e81be467633a0046b0ac5dd823cdc621a5cc",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-04-26-sample-code-from-wpf-sl-quarterly-review.markdown",
+      "output": "src/content/blog/2011-04-26-sample-code-from-wpf-sl-quarterly-review.md",
+      "title": "Sample code from WPF / SL Quarterly Review",
+      "date": "2011-04-26",
+      "originalDate": "2011-04-26T00:00:00.0000000",
+      "url": "/wpf/2011/04/26/sample-code-from-wpf-sl-quarterly-review.html",
+      "legacyUrls": [
+        "/wpf/2011/04/25/sample-code-from-wpf-sl-quarterly-review.html"
+      ],
+      "sourceSha256": "d47be4a0cc31310ec4d501d204377c90b13918ec7275d7cc62e9601d3dd1faa7",
+      "originalBodySha256": "10f1f53c7e5ee2b0ff9677ee362d977e65e9d093b5eb8c56bac8ebbb6b4ba68b",
+      "migratedBodySha256": "10f1f53c7e5ee2b0ff9677ee362d977e65e9d093b5eb8c56bac8ebbb6b4ba68b",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2011-11-17-wpf-prism-biology.markdown",
+      "output": "src/content/blog/2011-11-17-wpf-prism-biology.md",
+      "title": "WPF + Prism + Biology!",
+      "date": "2011-11-17",
+      "originalDate": "2011-11-17T00:00:00.0000000",
+      "url": "/wpf/2011/11/17/wpf-prism-biology.html",
+      "legacyUrls": [
+        "/wpf/2011/11/16/wpf-prism-biology.html"
+      ],
+      "sourceSha256": "3b52bb73beb90aee0a9beea7f636615fd3578b29fc57283add0e519326dd2003",
+      "originalBodySha256": "cd84b59ab3894a17766b9ed6ca704a151ec8b941d9ecab6672a09320fae9ead3",
+      "migratedBodySha256": "cd84b59ab3894a17766b9ed6ca704a151ec8b941d9ecab6672a09320fae9ead3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-01-17-dot-plotting-with-net-bio.markdown",
+      "output": "src/content/blog/2012-01-17-dot-plotting-with-net-bio.md",
+      "title": "Dot-plotting with .NET Bio",
+      "date": "2012-01-17",
+      "originalDate": "2012-01-17T00:00:00.0000000",
+      "url": "/bio/2012/01/17/dot-plotting-with-net-bio.html",
+      "legacyUrls": [
+        "/bio/2012/01/16/dot-plotting-with-net-bio.html"
+      ],
+      "sourceSha256": "35c750b50a23ccadbaab429a24a8cedb4906f6cd3cb77cc8883ed8f947b228ff",
+      "originalBodySha256": "ff110eea6eb28e699a121b2a1939d3419f5082142868654eed74cca1e9194d05",
+      "migratedBodySha256": "ff110eea6eb28e699a121b2a1939d3419f5082142868654eed74cca1e9194d05",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-02-02-sequence-dot-plots-part-ii.markdown",
+      "output": "src/content/blog/2012-02-02-sequence-dot-plots-part-ii.md",
+      "title": "Sequence Dot Plots part II",
+      "date": "2012-02-02",
+      "originalDate": "2012-02-02T00:00:00.0000000",
+      "url": "/bio/2012/02/02/sequence-dot-plots-part-ii.html",
+      "legacyUrls": [
+        "/bio/2012/02/01/sequence-dot-plots-part-ii.html"
+      ],
+      "sourceSha256": "bcf4c0b88c805af5b5fd708036654e8f94d1f76331ad44cde198c84cc3f04b46",
+      "originalBodySha256": "22a8478afef1f3fa8c66bb55d0d821fdffc14a890ca54052894d71d0701dbafb",
+      "migratedBodySha256": "22a8478afef1f3fa8c66bb55d0d821fdffc14a890ca54052894d71d0701dbafb",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-02-24-net-bio-is-now-available-via-nuget.markdown",
+      "output": "src/content/blog/2012-02-24-net-bio-is-now-available-via-nuget.md",
+      "title": ".NET Bio is now available via NuGet!",
+      "date": "2012-02-24",
+      "originalDate": "2012-02-24T00:00:00.0000000",
+      "url": "/bio/2012/02/24/net-bio-is-now-available-via-nuget.html",
+      "legacyUrls": [
+        "/bio/2012/02/23/net-bio-is-now-available-via-nuget.html"
+      ],
+      "sourceSha256": "3ed80b50ecc5210ee9742088d7f4762cc331fe4d346a84b0683853898ce71698",
+      "originalBodySha256": "f37e63b05914f4bdf195db977083e394a7228cc55f9e6635fd592447ae7cddd8",
+      "migratedBodySha256": "f37e63b05914f4bdf195db977083e394a7228cc55f9e6635fd592447ae7cddd8",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-03-01-inotifypropertychanged-in-net-4-5.markdown",
+      "output": "src/content/blog/2012-03-01-inotifypropertychanged-in-net-4-5.md",
+      "title": "INotifyPropertyChanged in .NET 4.5",
+      "date": "2012-03-01",
+      "originalDate": "2012-03-01T00:00:00.0000000",
+      "url": "/dotnet/2012/03/01/inotifypropertychanged-in-net-4-5.html",
+      "legacyUrls": [
+        "/dotnet/2012/02/29/inotifypropertychanged-in-net-4-5.html"
+      ],
+      "sourceSha256": "d31bd1441df1d82f1470c2a8cde7339245b37d568814def523e6429302a6cead",
+      "originalBodySha256": "fe42c31726113d8dc80b1da7f00b4abb43d65276fd1cf314b3a0349e88566e49",
+      "migratedBodySha256": "fe42c31726113d8dc80b1da7f00b4abb43d65276fd1cf314b3a0349e88566e49",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-03-10-dynamic-type-binding-in-wpf-4-5.markdown",
+      "output": "src/content/blog/2012-03-10-dynamic-type-binding-in-wpf-4-5.md",
+      "title": "Dynamic type binding in WPF 4.5",
+      "date": "2012-03-10",
+      "originalDate": "2012-03-10T00:00:00.0000000",
+      "url": "/wpf/2012/03/10/dynamic-type-binding-in-wpf-4-5.html",
+      "legacyUrls": [
+        "/wpf/2012/03/09/dynamic-type-binding-in-wpf-4-5.html"
+      ],
+      "sourceSha256": "213dac385b6a13118990f361e31ffc7333fbab06ce40e7b1fec42890ee95b9e4",
+      "originalBodySha256": "4e36728704be357312baba8c2c827257ec44f62bb347998ee6be8563d5b8502e",
+      "migratedBodySha256": "4e36728704be357312baba8c2c827257ec44f62bb347998ee6be8563d5b8502e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-06-21-mvvmhelpers-for-windows-8-metro.markdown",
+      "output": "src/content/blog/2012-06-21-mvvmhelpers-for-windows-8-metro.md",
+      "title": "MVVMHelpers for Windows 8 Metro",
+      "date": "2012-06-21",
+      "originalDate": "2012-06-21T00:00:00.0000000",
+      "url": "/mvvm/2012/06/21/mvvmhelpers-for-windows-8-metro.html",
+      "legacyUrls": [
+        "/mvvm/2012/06/20/mvvmhelpers-for-windows-8-metro.html"
+      ],
+      "sourceSha256": "a886fd8cb36c7f9359402c3e3358dbcc0969687a6485efbba2e5c45533eb07a6",
+      "originalBodySha256": "837d12bade20944596a83d1824df3d2fbdb17b8ecb83de62100638f2709d8e37",
+      "migratedBodySha256": "837d12bade20944596a83d1824df3d2fbdb17b8ecb83de62100638f2709d8e37",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-08-22-mvvmhelpers-for-windows-8-metro-rtm-released.markdown",
+      "output": "src/content/blog/2012-08-22-mvvmhelpers-for-windows-8-metro-rtm-released.md",
+      "title": "MVVMHelpers for Windows 8 Metro RTM released",
+      "date": "2012-08-22",
+      "originalDate": "2012-08-22T00:00:00.0000000",
+      "url": "/mvvm/2012/08/22/mvvmhelpers-for-windows-8-metro-rtm-released.html",
+      "legacyUrls": [
+        "/mvvm/2012/08/21/mvvmhelpers-for-windows-8-metro-rtm-released.html"
+      ],
+      "sourceSha256": "b5aabd435debd54a3607a1e25329a1d8690e2f2e23c6ab7a99e0be5c0c7de5a2",
+      "originalBodySha256": "e1c4c9a3587d9434dfaaeac44c1dd1494d7fb5e5a21ef7f9e3c8e6fb1c337c05",
+      "migratedBodySha256": "e1c4c9a3587d9434dfaaeac44c1dd1494d7fb5e5a21ef7f9e3c8e6fb1c337c05",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-08-24-problem-with-mef-in-windows-8-style-apps-metro.markdown",
+      "output": "src/content/blog/2012-08-24-problem-with-mef-in-windows-8-style-apps-metro.md",
+      "title": "Problem with MEF in Windows 8 style apps (Metro)",
+      "date": "2012-08-24",
+      "originalDate": "2012-08-24T00:00:00.0000000",
+      "url": "/mvvm/2012/08/24/problem-with-mef-in-windows-8-style-apps-metro.html",
+      "legacyUrls": [
+        "/mvvm/2012/08/23/problem-with-mef-in-windows-8-style-apps-metro.html"
+      ],
+      "sourceSha256": "282d1485d3d62228cc6bc546942a2df2a43fa121f5d814050cdd5a9e7f4d4a93",
+      "originalBodySha256": "0f9d46d86c417c47304409cf462126c5336448a63e214b303e1d9021617576b3",
+      "migratedBodySha256": "0f9d46d86c417c47304409cf462126c5336448a63e214b303e1d9021617576b3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2012-08-30-using-behaviors-with-elementname-bindings-in-windows-8-metro.markdown",
+      "output": "src/content/blog/2012-08-30-using-behaviors-with-elementname-bindings-in-windows-8-metro.md",
+      "title": "Using behaviors with ElementName bindings in Windows 8 Metro",
+      "date": "2012-08-30",
+      "originalDate": "2012-08-30T00:00:00.0000000",
+      "url": "/mvvm/2012/08/30/using-behaviors-with-elementname-bindings-in-windows-8-metro.html",
+      "legacyUrls": [
+        "/mvvm/2012/08/29/using-behaviors-with-elementname-bindings-in-windows-8-metro.html"
+      ],
+      "sourceSha256": "c6ed5ce624a7adab577b28d23784f38ec1bb7fdc5d19f0bb922d6e620ca4eb8a",
+      "originalBodySha256": "3bbe2cf73ce8a26003d15cdadf6690689bd6a2b119c40ae42178b163f6a52ffd",
+      "migratedBodySha256": "3bbe2cf73ce8a26003d15cdadf6690689bd6a2b119c40ae42178b163f6a52ffd",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-03-13-mvvmhelpers-metro-updated.markdown",
+      "output": "src/content/blog/2013-03-13-mvvmhelpers-metro-updated.md",
+      "title": "MVVMHelpers.Metro updated",
+      "date": "2013-03-13",
+      "originalDate": "2013-03-13T00:00:00.0000000",
+      "url": "/mvvm/2013/03/13/mvvmhelpers-metro-updated.html",
+      "legacyUrls": [
+        "/mvvm/2013/03/12/mvvmhelpers-metro-updated.html"
+      ],
+      "sourceSha256": "e4927964e905fd6d57bbd7c6b8f1f2174fe8b517b2d1de8b134b1ad7c7aecefb",
+      "originalBodySha256": "6a69623478df03708c8904ce8831bab767f0f2ea6fbaf52c0dd987610da41489",
+      "migratedBodySha256": "6a69623478df03708c8904ce8831bab767f0f2ea6fbaf52c0dd987610da41489",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-04-26-navigation-and-persistence-with-mvvm-in-windows-store-apps-take-2.markdown",
+      "output": "src/content/blog/2013-04-26-navigation-and-persistence-with-mvvm-in-windows-store-apps-take-2.md",
+      "title": "Navigation and Persistence with MVVM in Windows Store Apps take #2",
+      "date": "2013-04-26",
+      "originalDate": "2013-04-26T00:00:00.0000000",
+      "url": "/mvvm/2013/04/26/navigation-and-persistence-with-mvvm-in-windows-store-apps-take-2.html",
+      "legacyUrls": [
+        "/mvvm/2013/04/25/navigation-and-persistence-with-mvvm-in-windows-store-apps-take-2.html"
+      ],
+      "sourceSha256": "d1890849235bf53447fb324d50a973337cf7ad70f9614c9830797ebb169d12ac",
+      "originalBodySha256": "b751f4a1b3cf781054d430b3187de264eb4b87ae4d6f23ac76aa3a025e7ae391",
+      "migratedBodySha256": "b751f4a1b3cf781054d430b3187de264eb4b87ae4d6f23ac76aa3a025e7ae391",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-05-06-synchronizing-collections-in-windows-store-apps.markdown",
+      "output": "src/content/blog/2013-05-06-synchronizing-collections-in-windows-store-apps.md",
+      "title": "Synchronizing Collections in Windows Store Apps",
+      "date": "2013-05-06",
+      "originalDate": "2013-05-06T00:00:00.0000000",
+      "url": "/mvvm/2013/05/06/synchronizing-collections-in-windows-store-apps.html",
+      "legacyUrls": [
+        "/mvvm/2013/05/05/synchronizing-collections-in-windows-store-apps.html"
+      ],
+      "sourceSha256": "d782bd4aedfddec5859dd927a3239f0f5155106458f2968fc7cc525dcf5a04fd",
+      "originalBodySha256": "3bd7e2ca042c611c30ea320d84b4282d993acdbbaa4eb0aa26f7751e95320f00",
+      "migratedBodySha256": "3bd7e2ca042c611c30ea320d84b4282d993acdbbaa4eb0aa26f7751e95320f00",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-05-07-net-bio-1-1-alpha-available-now.markdown",
+      "output": "src/content/blog/2013-05-07-net-bio-1-1-alpha-available-now.md",
+      "title": ".NET Bio 1.1 alpha available now",
+      "date": "2013-05-07",
+      "originalDate": "2013-05-07T00:00:00.0000000",
+      "url": "/bio/2013/05/07/net-bio-1-1-alpha-available-now.html",
+      "legacyUrls": [
+        "/bio/2013/05/06/net-bio-1-1-alpha-available-now.html"
+      ],
+      "sourceSha256": "0d1ee34d3c120d3dfc98a838bdb2e0fb7e756ea70082aaf203ba86732e1300b7",
+      "originalBodySha256": "576815dfbdf90de4231cb7d3dc77d0d4f238d1bb56141274fd11e5815124757c",
+      "migratedBodySha256": "576815dfbdf90de4231cb7d3dc77d0d4f238d1bb56141274fd11e5815124757c",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-05-08-variable-sized-tiles-in-windows-store-apps.markdown",
+      "output": "src/content/blog/2013-05-08-variable-sized-tiles-in-windows-store-apps.md",
+      "title": "Variable sized tiles in Windows Store Apps",
+      "date": "2013-05-08",
+      "originalDate": "2013-05-08T00:00:00.0000000",
+      "url": "/mvvm/2013/05/08/variable-sized-tiles-in-windows-store-apps.html",
+      "legacyUrls": [
+        "/mvvm/2013/05/07/variable-sized-tiles-in-windows-store-apps.html"
+      ],
+      "sourceSha256": "94458c29847d4b49f4f892149b0c8d1ba683b5c62243316d5f1a4bd8b51642f2",
+      "originalBodySha256": "e3eb914f9f667c5a065bb20fd94c6184b15791ad2ed7775a2a351fa25b82cb11",
+      "migratedBodySha256": "e3eb914f9f667c5a065bb20fd94c6184b15791ad2ed7775a2a351fa25b82cb11",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-05-24-watermark-textbox-in-windows-store-apps.markdown",
+      "output": "src/content/blog/2013-05-24-watermark-textbox-in-windows-store-apps.md",
+      "title": "Watermark TextBox in Windows Store apps",
+      "date": "2013-05-24",
+      "originalDate": "2013-05-24T00:00:00.0000000",
+      "url": "/mvvm/2013/05/24/watermark-textbox-in-windows-store-apps.html",
+      "legacyUrls": [
+        "/mvvm/2013/05/23/watermark-textbox-in-windows-store-apps.html"
+      ],
+      "sourceSha256": "5fd4591ad33ce39c1fd51da7d99e137791548a94b75179565ca6194af8d87751",
+      "originalBodySha256": "165f88bdcc6fdcb391cdde2679097ec60d13d1e62cd52e69d8d41fb3b20c8808",
+      "migratedBodySha256": "165f88bdcc6fdcb391cdde2679097ec60d13d1e62cd52e69d8d41fb3b20c8808",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-05-28-adding-a-watermark-to-a-passwordbox-in-a-windows-store-app.markdown",
+      "output": "src/content/blog/2013-05-28-adding-a-watermark-to-a-passwordbox-in-a-windows-store-app.md",
+      "title": "Adding a watermark to a PasswordBox in a Windows Store app",
+      "date": "2013-05-28",
+      "originalDate": "2013-05-28T00:00:00.0000000",
+      "url": "/mvvm/2013/05/28/adding-a-watermark-to-a-passwordbox-in-a-windows-store-app.html",
+      "legacyUrls": [
+        "/mvvm/2013/05/27/adding-a-watermark-to-a-passwordbox-in-a-windows-store-app.html"
+      ],
+      "sourceSha256": "5eded2bb41fc074854228a72f2d58cf51d3548906b2b1962c5e78746095532b1",
+      "originalBodySha256": "d7dcce4ba8a17d0a7d736dbff9f49ff968fc077c4ced72347e5c5d98b9926bc6",
+      "migratedBodySha256": "d7dcce4ba8a17d0a7d736dbff9f49ff968fc077c4ced72347e5c5d98b9926bc6",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-07-23-using-net-bio-with-windows-store-apps.markdown",
+      "output": "src/content/blog/2013-07-23-using-net-bio-with-windows-store-apps.md",
+      "title": "Using .NET Bio with Windows Store apps",
+      "date": "2013-07-23",
+      "originalDate": "2013-07-23T00:00:00.0000000",
+      "url": "/bio/2013/07/23/using-net-bio-with-windows-store-apps.html",
+      "legacyUrls": [
+        "/bio/2013/07/22/using-net-bio-with-windows-store-apps.html"
+      ],
+      "sourceSha256": "21f7199673ba383a8eacd6257962ab8dbb98924b030851b77bf452c0f22893fc",
+      "originalBodySha256": "e300c572b06beb8db783da5e85c9c5a615b46380acfe9eeebae33e92f7455307",
+      "migratedBodySha256": "e300c572b06beb8db783da5e85c9c5a615b46380acfe9eeebae33e92f7455307",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-07-25-moving-from-synchronous-apis-to-async-apis.markdown",
+      "output": "src/content/blog/2013-07-25-moving-from-synchronous-apis-to-async-apis.md",
+      "title": "Moving from synchronous APIs to async APIs",
+      "date": "2013-07-25",
+      "originalDate": "2013-07-25T00:00:00.0000000",
+      "url": "/dotnet/2013/07/25/moving-from-synchronous-apis-to-async-apis.html",
+      "legacyUrls": [
+        "/dotnet/2013/07/24/moving-from-synchronous-apis-to-async-apis.html"
+      ],
+      "sourceSha256": "4b6c80da119eca8eb56bc128730d5f3bbdd968890335a82cbe50afdcdddb5abe",
+      "originalBodySha256": "5a55d50806174bc6a173ae365d1907136c9f96edc85c1df7c57986b23001fa85",
+      "migratedBodySha256": "5a55d50806174bc6a173ae365d1907136c9f96edc85c1df7c57986b23001fa85",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-07-26-introducing-biowf-workflow-bioinformatics-designer.markdown",
+      "output": "src/content/blog/2013-07-26-introducing-biowf-workflow-bioinformatics-designer.md",
+      "title": "Introducing BioWF - Workflow Bioinformatics Designer",
+      "date": "2013-07-26",
+      "originalDate": "2013-07-26T00:00:00.0000000",
+      "url": "/bio/2013/07/26/introducing-biowf-workflow-bioinformatics-designer.html",
+      "legacyUrls": [
+        "/bio/2013/07/25/introducing-biowf-workflow-bioinformatics-designer.html"
+      ],
+      "sourceSha256": "724276f73cad366fa2414e43fecfa6d3a7e54d799a59d2f179b97c9111519c4c",
+      "originalBodySha256": "9ad95c868a661ff0e6e72b3f93502e9b247e8e5bd4b008082c57c29833480412",
+      "migratedBodySha256": "9ad95c868a661ff0e6e72b3f93502e9b247e8e5bd4b008082c57c29833480412",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-08-02-mixing-asynchronous-and-synchronous-code.markdown",
+      "output": "src/content/blog/2013-08-02-mixing-asynchronous-and-synchronous-code.md",
+      "title": "Mixing asynchronous and synchronous code",
+      "date": "2013-08-02",
+      "originalDate": "2013-08-02T00:00:00.0000000",
+      "url": "/dotnet/2013/08/02/mixing-asynchronous-and-synchronous-code.html",
+      "legacyUrls": [
+        "/dotnet/2013/08/01/mixing-asynchronous-and-synchronous-code.html"
+      ],
+      "sourceSha256": "7fb8945c96870e441cf223964faa1bcd34fd0fc0f7eac98ff44dcb3d3eb54ac6",
+      "originalBodySha256": "579760e455717c3788bcf0683cac48bc7d1c41549c57c665fac7b90409f667f7",
+      "migratedBodySha256": "579760e455717c3788bcf0683cac48bc7d1c41549c57c665fac7b90409f667f7",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-09-10-making-async-popups-in-wsas.markdown",
+      "output": "src/content/blog/2013-09-10-making-async-popups-in-wsas.md",
+      "title": "Making Async Popups in WSAs",
+      "date": "2013-09-10",
+      "originalDate": "2013-09-10T00:00:00.0000000",
+      "url": "/uwp/2013/09/10/making-async-popups-in-wsas.html",
+      "legacyUrls": [
+        "/uwp/2013/09/09/making-async-popups-in-wsas.html"
+      ],
+      "sourceSha256": "92c8753443becab38d0d13370637c425d7ea62172c67787e618808764302cbc8",
+      "originalBodySha256": "1a7100c1838a16ce1db403d57d7696f60fb078e70cd016dafb719b169f3513f2",
+      "migratedBodySha256": "1a7100c1838a16ce1db403d57d7696f60fb078e70cd016dafb719b169f3513f2",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-09-11-behaviors-in-windows-8-1-store-apps.markdown",
+      "output": "src/content/blog/2013-09-11-behaviors-in-windows-8-1-store-apps.md",
+      "title": "Behaviors in Windows 8.1 Store Apps",
+      "date": "2013-09-11",
+      "originalDate": "2013-09-11T00:00:00.0000000",
+      "url": "/mvvm/2013/09/11/behaviors-in-windows-8-1-store-apps.html",
+      "legacyUrls": [
+        "/mvvm/2013/09/10/behaviors-in-windows-8-1-store-apps.html"
+      ],
+      "sourceSha256": "870e47aa549960b109ceb31b793e97d5a9c501ca2995cfd671d700b01b962b40",
+      "originalBodySha256": "6ee86436a3180c4be8712927aa5e2b4dc391bcbee3769592a31d3c8ae6844e1e",
+      "migratedBodySha256": "6ee86436a3180c4be8712927aa5e2b4dc391bcbee3769592a31d3c8ae6844e1e",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-11-19-viewmodel-triggers.markdown",
+      "output": "src/content/blog/2013-11-19-viewmodel-triggers.md",
+      "title": "ViewModel triggers",
+      "date": "2013-11-19",
+      "originalDate": "2013-11-19T00:00:00.0000000",
+      "url": "/dotnet/2013/11/19/viewmodel-triggers.html",
+      "legacyUrls": [
+        "/dotnet/2013/11/18/viewmodel-triggers.html"
+      ],
+      "sourceSha256": "4ba3904c3ba4f92fd29ab0e20ee12a25c5ed901cc207b97a26309858677c5a3a",
+      "originalBodySha256": "62fab3ab1d9c4404ef2dfb43ae19e2678873357ff8f5b23a7e14c2b6ceaf2379",
+      "migratedBodySha256": "62fab3ab1d9c4404ef2dfb43ae19e2678873357ff8f5b23a7e14c2b6ceaf2379",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-11-20-monotouch-dialog-webcast.markdown",
+      "output": "src/content/blog/2013-11-20-monotouch-dialog-webcast.md",
+      "title": "MonoTouch.Dialog webcast",
+      "date": "2013-11-20",
+      "originalDate": "2013-11-20T00:00:00.0000000",
+      "url": "/dotnet/2013/11/20/monotouch-dialog-webcast.html",
+      "legacyUrls": [
+        "/dotnet/2013/11/19/monotouch-dialog-webcast.html"
+      ],
+      "sourceSha256": "db38d388efb43b16cf3782b4fbbb2ada8a85586c7999b924f61ab2beb902e8b1",
+      "originalBodySha256": "76c00f7137bbbd9589b00899c9dba30ab1ec2e9088c64cae315e65c635883371",
+      "migratedBodySha256": "76c00f7137bbbd9589b00899c9dba30ab1ec2e9088c64cae315e65c635883371",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-11-26-managing-focus-with-mvvm-in-windows-store-apps.markdown",
+      "output": "src/content/blog/2013-11-26-managing-focus-with-mvvm-in-windows-store-apps.md",
+      "title": "Managing focus with MVVM in Windows Store Apps",
+      "date": "2013-11-26",
+      "originalDate": "2013-11-26T00:00:00.0000000",
+      "url": "/mvvm/2013/11/26/managing-focus-with-mvvm-in-windows-store-apps.html",
+      "legacyUrls": [
+        "/mvvm/2013/11/25/managing-focus-with-mvvm-in-windows-store-apps.html"
+      ],
+      "sourceSha256": "5f7b04461de716f65f4af86442eeae0c0e7bb44d0b427edc26ce21f63af3f6b1",
+      "originalBodySha256": "579d25c9222378d8ae3010a350aa7d8d0b01cf593721b90cb167253cbd7da04d",
+      "migratedBodySha256": "579d25c9222378d8ae3010a350aa7d8d0b01cf593721b90cb167253cbd7da04d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-12-06-building-restful-services-webapi.markdown",
+      "output": "src/content/blog/2013-12-06-building-restful-services-webapi.md",
+      "title": "Building RESTful services with WebApi",
+      "date": "2013-12-06",
+      "originalDate": "2013-12-06T00:00:00.0000000",
+      "url": "/dotnet/2013/12/06/building-restful-services-webapi.html",
+      "legacyUrls": [
+        "/dotnet/2013/12/05/building-restful-services-webapi.html"
+      ],
+      "sourceSha256": "62c2492c46d8762cc87e574dbe7e2cac840c123c065b02d3fc896046cef5abd8",
+      "originalBodySha256": "9e224397ead85c3c327464daa0c9cd0e12879813e2d7f5cc5b33a7a5b043f386",
+      "migratedBodySha256": "9e224397ead85c3c327464daa0c9cd0e12879813e2d7f5cc5b33a7a5b043f386",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-12-10-default-cancel-button-behaviors.markdown",
+      "output": "src/content/blog/2013-12-10-default-cancel-button-behaviors.md",
+      "title": "Default and Cancel button behaviors",
+      "date": "2013-12-10",
+      "originalDate": "2013-12-10T00:00:00.0000000",
+      "url": "/mvvm/2013/12/10/default-cancel-button-behaviors.html",
+      "legacyUrls": [
+        "/mvvm/2013/12/09/default-cancel-button-behaviors.html"
+      ],
+      "sourceSha256": "05201b1304833edef08d53b7132864e5bb2d829635f1986d45f81ceccf228476",
+      "originalBodySha256": "8ce3a8774d0d0c15ba3790d955fa14a6bc7af0d5b64e08467949f9b8db67927d",
+      "migratedBodySha256": "8ce3a8774d0d0c15ba3790d955fa14a6bc7af0d5b64e08467949f9b8db67927d",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-12-11-numerictextboxbehavior-wsa.markdown",
+      "output": "src/content/blog/2013-12-11-numerictextboxbehavior-wsa.md",
+      "title": "NumericTextBoxBehavior for XAML-based Windows Store Applications",
+      "date": "2013-12-11",
+      "originalDate": "2013-12-11T00:00:00.0000000",
+      "url": "/mvvm/2013/12/11/numerictextboxbehavior-wsa.html",
+      "legacyUrls": [
+        "/mvvm/2013/12/10/numerictextboxbehavior-wsa.html"
+      ],
+      "sourceSha256": "da039eb9d9cab3478dda592b82c4202b921a30fcf1e1f6a817060c1acc730084",
+      "originalBodySha256": "4b799fba9b044bd742ec370c210ec9905d5e00110d3acfb607b58815417724b3",
+      "migratedBodySha256": "4b799fba9b044bd742ec370c210ec9905d5e00110d3acfb607b58815417724b3",
+      "transformations": []
+    },
+    {
+      "source": "_posts/2013-12-20-building-windows-store-apps-htmljs-winjs.markdown",
+      "output": "src/content/blog/2013-12-20-building-windows-store-apps-htmljs-winjs.md",
+      "title": "Building Windows Store apps with HTML/JS and WinJS",
+      "date": "2013-12-20",
+      "originalDate": "2013-12-20T00:00:00.0000000",
+      "url": "/mvvm/2013/12/20/building-windows-store-apps-htmljs-winjs.html",
+      "legacyUrls": [
+        "/mvvm/2013/12/19/building-windows-store-apps-htmljs-winjs.html"
+      ],
+      "sourceSha256": "fa6e90d0d50cfdee3be8434bec6bef57df8ecef30aee73fde9e7086c053309fc",
+      "originalBodySha256": "b6ae561a9506811cbbc450f4f302dc57578aa5c5b317afa3ac18be0b4258a997",
+      "migratedBodySha256": "b6ae561a9506811cbbc450f4f302dc57578aa5c5b317afa3ac18be0b4258a997",
+      "transformations": []
+    }
+  ],
+  "assets": [
+    {
+      "path": "/images/AddReference-Behaviors.jpg",
+      "bytes": 43389,
+      "sha256": "7151e918822279c4cacdc8373677da41398cf4c883ad3c950fafad31c7b344b7"
+    },
+    {
+      "path": "/images/AsyncDataBind.jpg",
+      "bytes": 21744,
+      "sha256": "37c4490ebf088b92a8bf0ff4c7f4d34dca4fd6c095d1596716a65ca2bfb03c3d"
+    },
+    {
+      "path": "/images/Bio.png",
+      "bytes": 161181,
+      "sha256": "67ad3e2aa80404a1975655bb696d092ab3b4b127bc22a491bd48a3a53416e042"
+    },
+    {
+      "path": "/images/Bio_thumb.png",
+      "bytes": 181404,
+      "sha256": "96042136faa87d49fca017058e538f56d2c05ac84863aad0976cec9eb009a025"
+    },
+    {
+      "path": "/images/Blend-Behaviors.jpg",
+      "bytes": 21218,
+      "sha256": "f6772ad1cfb92c8b87c9202a00a39e5716f6af12d697f158f1b005d488603cc5"
+    },
+    {
+      "path": "/images/CATUI.Overview.Shrink_thumb.png",
+      "bytes": 247300,
+      "sha256": "055c6812bbaf01883108cfc9f27d8fcc627142fedddcaa1184c8f1814edbc47c"
+    },
+    {
+      "path": "/images/Class-List-Behaviors.jpg",
+      "bytes": 49864,
+      "sha256": "355e4e6378790418f3c05840cc120021bef93d3e7e531057ef1a77c07cacd1b1"
+    },
+    {
+      "path": "/images/ColorsView.png",
+      "bytes": 280799,
+      "sha256": "5c6efda428291cc62dcca7fc44b4672c0d94bcdc79246090b5830578ce9384a7"
+    },
+    {
+      "path": "/images/ColorsView1-1024x640.png",
+      "bytes": 38133,
+      "sha256": "8e7306c5ba4fddbc623bb67f7c9417da8f42b47b6ac1f02c1deff513aeefce72"
+    },
+    {
+      "path": "/images/ColorsView1.png",
+      "bytes": 117097,
+      "sha256": "6e7238774aa0841bf704cf4e78a5176a263e82d787d84e4f64a88f4b7381b4c6"
+    },
+    {
+      "path": "/images/CustomLauncher.png",
+      "bytes": 100328,
+      "sha256": "ac266313cf4d56e83f5aace5d0d416826afabe1f5f5ac686ff4867a668f69345"
+    },
+    {
+      "path": "/images/CustomTypeProviderWpf45.png",
+      "bytes": 26572,
+      "sha256": "576a54b209565e77511d5a20a68305c7c0f1a269ec50f64aebfb6254fd5bf4ca"
+    },
+    {
+      "path": "/images/FocusApp.jpg",
+      "bytes": 10492,
+      "sha256": "28ebfca0a8d67d86fa9884ab138fd82931c27e25927b6ef35b881dba23d43b82"
+    },
+    {
+      "path": "/images/Folder-Behaviors.jpg",
+      "bytes": 20646,
+      "sha256": "a7f2931468b8a36a47fd7aeba3af5338fe9a7d355206daa35ed160178acc7e43"
+    },
+    {
+      "path": "/images/GamePrefSolution_thumb.jpg",
+      "bytes": 19281,
+      "sha256": "5f922e9d0ac312279bbe92c982b660b62cd221eaec480c55ef3d8b410595933f"
+    },
+    {
+      "path": "/images/INPCPicture.png",
+      "bytes": 11927,
+      "sha256": "8f6032786995d40285d4b8bf0ba943441deb58993939b703f8563016d4b8b718"
+    },
+    {
+      "path": "/images/MVVMHelpers81.jpg",
+      "bytes": 81976,
+      "sha256": "41a4644493d70ca5512352956bb39a6960d167c4049d51d3b65695a40bafdad1"
+    },
+    {
+      "path": "/images/NewDebugFeatures11.jpg",
+      "bytes": 85059,
+      "sha256": "12ed681b7a9883fb90ff8da5637627eff20db22ae57a8698589dc8a8d570eb36"
+    },
+    {
+      "path": "/images/NewProjectDialog-300x207.png",
+      "bytes": 21054,
+      "sha256": "3edb5c841fd8011a9a0fbde9114a5d0c0a429ecafdd59fe0591d5e25fc9866c1"
+    },
+    {
+      "path": "/images/NewProjectDialog.png",
+      "bytes": 64798,
+      "sha256": "f117a68208fc7f66371ba4fe4ac06da34f0cc77ab5d9bcf3590798660c5c4701"
+    },
+    {
+      "path": "/images/NugetDialog-300x200.png",
+      "bytes": 17992,
+      "sha256": "361a3bb6919febfae55a9a6842cf33bec21b3bee6c5e0b898ea0cc60f257657d"
+    },
+    {
+      "path": "/images/NugetDialog.png",
+      "bytes": 62966,
+      "sha256": "4432d72ee44d608d62695c13be35b340f516e9da3f38607095b0eeecdbccac5b"
+    },
+    {
+      "path": "/images/ObjectBrowser.png",
+      "bytes": 39653,
+      "sha256": "712dfc0cf373f3538d6f61368c2986f3449fb956bc4b86097dae2966a9b49ef4"
+    },
+    {
+      "path": "/images/PasswordBoxBehavior.jpg",
+      "bytes": 4072,
+      "sha256": "999a6e353cc56c4837c9a51b5886c9dda0f111943d7a142e01934e38accd9a61"
+    },
+    {
+      "path": "/images/RenameTreeNodePic_thumb.jpg",
+      "bytes": 13445,
+      "sha256": "6bbd97f50b3e53e7b7190cf3fc0bbe2977eb6c42b3a498be16d25fabfceef0dd"
+    },
+    {
+      "path": "/images/ScreenShot001.jpg",
+      "bytes": 58014,
+      "sha256": "061db5cd94bbce16fd3c2f4d672f300ef1219afb9a29bc4749b11c492d5c0429"
+    },
+    {
+      "path": "/images/ScreenShot002.jpg",
+      "bytes": 48704,
+      "sha256": "a2d40a9b4398ae96b1c7708a0e76f07f68e7466c266c654c094c62dfd64b2e47"
+    },
+    {
+      "path": "/images/ServiceProviderDefinition_thumb.jpg",
+      "bytes": 9029,
+      "sha256": "23945e76527e7fb4c30b96b47e4211a8b838b788dd1e971fd57b95c77048e182"
+    },
+    {
+      "path": "/images/Solution.jpg",
+      "bytes": 63452,
+      "sha256": "a8d558b75f05c98092c36af509a178a3da63ad2339e669a4e1750a44c0ae94b8"
+    },
+    {
+      "path": "/images/TabPage_01.jpg",
+      "bytes": 19963,
+      "sha256": "9dd92f086edd09a21e2234c41157a65cae5239ede6454d5a479667dfeaebf8b4"
+    },
+    {
+      "path": "/images/TaxViewer1.jpg",
+      "bytes": 66783,
+      "sha256": "55e44d31f5c34a43bc893e9ba378ca83e36c1897d585286099d0ba83b365f4b4"
+    },
+    {
+      "path": "/images/Tools1.png",
+      "bytes": 117582,
+      "sha256": "6ff24e927bf530bed62b9658173ba5d94f8947e0c94d475d2b0c63be685b230d"
+    },
+    {
+      "path": "/images/Tools2.png",
+      "bytes": 145609,
+      "sha256": "f4cc63d1d60e13ab0be02c66694c64ca6a24b40b879b98eda46c91584f7be9ea"
+    },
+    {
+      "path": "/images/WatermarkText.jpg",
+      "bytes": 22555,
+      "sha256": "7ed8b6a012d7bd8fb9143227992b6fe1f0f93615e29086d191a34393d6e48f93"
+    },
+    {
+      "path": "/images/Win8Test-1024x640.png",
+      "bytes": 4062,
+      "sha256": "f55e2b5fa1562e70ef5339c10cd2ca7dd197e4ff07e9964d0c5e772fa5acbf2a"
+    },
+    {
+      "path": "/images/Win8Test.png",
+      "bytes": 25149,
+      "sha256": "16cedc187c3919b9f2116db44e84533059d7b335294a73a3929a00b4866f169e"
+    },
+    {
+      "path": "/images/WindowsStoreApp.jpg",
+      "bytes": 317339,
+      "sha256": "eeeaa85fb8dd1b673a864831f1b25de5c213648c503c271116dc2d5a4454433c"
+    },
+    {
+      "path": "/images/add-service-reference.jpg",
+      "bytes": 39328,
+      "sha256": "bc42369e96b99243b09e33e300699a024092a4a38e0b4bdc6294dff957a78d97"
+    },
+    {
+      "path": "/images/biowf1.jpg",
+      "bytes": 77236,
+      "sha256": "d3708e51b3fb0dbf9957f1ee9c4ee9599e0f2cb0a8a84365a7dd343b890a04e4"
+    },
+    {
+      "path": "/images/biowf10.jpg",
+      "bytes": 19486,
+      "sha256": "4d35260e9f2a5e9a3ad92c12048e1871fbe5aabe17d0c99808118d541361db86"
+    },
+    {
+      "path": "/images/biowf2.jpg",
+      "bytes": 95577,
+      "sha256": "dfe37c023e515c0e0b33c934d356ce95900d568ca9cee4695459e6ff7133c117"
+    },
+    {
+      "path": "/images/biowf3.jpg",
+      "bytes": 8919,
+      "sha256": "7392fc5e355124436c1559a1d00fd6eb30ddeed1f9dc3cff65f38b531f22d538"
+    },
+    {
+      "path": "/images/biowf4.jpg",
+      "bytes": 62421,
+      "sha256": "8d918b4c43d2e2f824fa56530560f3e67465bfd428b96fcc84c8335df206d367"
+    },
+    {
+      "path": "/images/biowf41-1024x603.jpg",
+      "bytes": 42641,
+      "sha256": "8531c44f3a9c87813ea7610b0dc89e9d25e1e1b7782b1400dab2c79f4c869f77"
+    },
+    {
+      "path": "/images/biowf41.jpg",
+      "bytes": 62421,
+      "sha256": "8d918b4c43d2e2f824fa56530560f3e67465bfd428b96fcc84c8335df206d367"
+    },
+    {
+      "path": "/images/biowf5.jpg",
+      "bytes": 17646,
+      "sha256": "b5d52599e84c401c7d45246d7da61b87797fff0b091fd206ab41ef5272eec943"
+    },
+    {
+      "path": "/images/biowf7.jpg",
+      "bytes": 15669,
+      "sha256": "3116bbb5f80bea03f3f1b93a46db1ba054cb70058a97c52ec2ad5303de75b6a8"
+    },
+    {
+      "path": "/images/biowf8.jpg",
+      "bytes": 22703,
+      "sha256": "25c12c286ba4ce0df48783db2d925825f6e01224b670d0c9995c96a48cdfdd4c"
+    },
+    {
+      "path": "/images/biowf9.jpg",
+      "bytes": 105711,
+      "sha256": "64542136ebc01fcd4718fdb9260ad52770e7b733d0d357065d2e58983ffe133b"
+    },
+    {
+      "path": "/images/datadriven-excel1.JPG",
+      "bytes": 11539,
+      "sha256": "a79831be53ae98e61080af2c3e4137c75dcba540be1d4c6c0e628e13b1352fc5"
+    },
+    {
+      "path": "/images/dot-plotting-with-net-bio-image.png",
+      "bytes": 249865,
+      "sha256": "f0d076fdd80a8ae08c3d17a106248224c7a839055dca61def1fdfdb270757e36"
+    },
+    {
+      "path": "/images/dot-plotting-with-net-bio-image_thumb.png",
+      "bytes": 184163,
+      "sha256": "881b2a7f938aa3151045626fdda458aa48af1418eaa2dfb490eb8f529621aba8"
+    },
+    {
+      "path": "/images/finalbiowf-1024x848.jpg",
+      "bytes": 118651,
+      "sha256": "cef95fb18b754a413cf86171f138f6e48b5e4d3ee2b4acd28ce23fe0fb8a17e0"
+    },
+    {
+      "path": "/images/finalbiowf.jpg",
+      "bytes": 107848,
+      "sha256": "a89a3440d04b6c528e841a6cf41f29f81d4d4194d381897ea47a4f8e125cb7f0"
+    },
+    {
+      "path": "/images/gesture_img.jpg",
+      "bytes": 53997,
+      "sha256": "ff051c5eaa1a20cd7087860309f3d201e0ac92630da00363e81d57587335d7bf"
+    },
+    {
+      "path": "/images/ildasm1.JPG",
+      "bytes": 10064,
+      "sha256": "1cc995f46f6c9f282b02186504a16dd2988d154f19ecf263cc0872ca336c29e6"
+    },
+    {
+      "path": "/images/image.png",
+      "bytes": 215094,
+      "sha256": "0df4f73321b01a0b4366224604f77a2d33e9058c538d5fe79ea345791eacd1b6"
+    },
+    {
+      "path": "/images/image001.png",
+      "bytes": 52775,
+      "sha256": "1093affc28b9a2ef224a363420e4c4fce3fa747760f0d58b2821292b97d22343"
+    },
+    {
+      "path": "/images/image003.jpg",
+      "bytes": 101416,
+      "sha256": "e799652f9111722fdb8d5fb5c9f72692367d1e2eb328e047ce47996cdf5d7309"
+    },
+    {
+      "path": "/images/image006.png",
+      "bytes": 35060,
+      "sha256": "0791524799a6dfd17849e07a4c9e3f70059ddf667335958d2760eb2be68bdadc"
+    },
+    {
+      "path": "/images/image008.png",
+      "bytes": 42562,
+      "sha256": "08d77a4b4a5092ce72eeac554e3f91b7d0ada8f00bee6b7b175aa9a2948483d1"
+    },
+    {
+      "path": "/images/image010.png",
+      "bytes": 11569,
+      "sha256": "1564619f9e244d09707cc37c6fbf3be2cc535c004d56fc618ff7b44268581201"
+    },
+    {
+      "path": "/images/image1.png",
+      "bytes": 161123,
+      "sha256": "1f099b574f9bec5ff3c91b6a0f8aef7fc180c04b5bc22fadb6e80b063575d109"
+    },
+    {
+      "path": "/images/image2.png",
+      "bytes": 17111,
+      "sha256": "ca2b04a00f61ffa0710af87ae1f3494b2f80781957a2dc5a1b92cdc8440330ca"
+    },
+    {
+      "path": "/images/image3.png",
+      "bytes": 129956,
+      "sha256": "88ec551594a1148ec412ba27f84d746756b5ce89c85292b8a755e4c0f91bb1dd"
+    },
+    {
+      "path": "/images/image4.png",
+      "bytes": 12171,
+      "sha256": "8183ae588e49c5a5759197209f9d299e26bbcfd5892fcb04e7702d12e338bb44"
+    },
+    {
+      "path": "/images/image5.png",
+      "bytes": 57450,
+      "sha256": "666cd96fe41cdb446c5d065a53c30026e98a0f4556f9789801e6c5b1b9aca032"
+    },
+    {
+      "path": "/images/image6.png",
+      "bytes": 22285,
+      "sha256": "d47c4c9e3b0ae14961856feb0814cfb46372b1abe3c0354af68963c4f284b557"
+    },
+    {
+      "path": "/images/image7.png",
+      "bytes": 9517,
+      "sha256": "a31757bbeb891c96d145c4d11dba891255d25257b942340bcd2b1c4abd49e55b"
+    },
+    {
+      "path": "/images/image_4.png",
+      "bytes": 98681,
+      "sha256": "8295b5208ed52e2de4cd6ed5e706b5fa9fc832613a54c0bda4596091cc3276fd"
+    },
+    {
+      "path": "/images/image_thumb.png",
+      "bytes": 123856,
+      "sha256": "334d1cf75bac7a92a29063088eb43f2b9b6a57f29930b6b8092f564a8458e59c"
+    },
+    {
+      "path": "/images/image_thumb1.png",
+      "bytes": 181427,
+      "sha256": "2708fb49c6a0564f341c8215019626d4ba11a08954bb98144fe30ec5ae4a3fa7"
+    },
+    {
+      "path": "/images/image_thumb2.png",
+      "bytes": 53320,
+      "sha256": "42ef6be88eba84190d99be8bddb68bf7bbe7e6dd8087b1a5d7236d4c6651f01b"
+    },
+    {
+      "path": "/images/image_thumb3.png",
+      "bytes": 114894,
+      "sha256": "03a438de6cc68128da0390e9620471a1864c030752d07a38221d039575531052"
+    },
+    {
+      "path": "/images/image_thumb4.png",
+      "bytes": 55174,
+      "sha256": "cad6f62fb42126c5ffd858e7373d8116d87917d97cea660be11d6f9b750d8722"
+    },
+    {
+      "path": "/images/image_thumb5.png",
+      "bytes": 102635,
+      "sha256": "7c166cfaf242f2b5ecd5be899a408e28124c96aee7b7eccea572c960201e9ab4"
+    },
+    {
+      "path": "/images/image_thumb6.png",
+      "bytes": 121066,
+      "sha256": "4c33f8fa9d745eab0730fd985fa3b330701d30a03458bb30d89dd3ed1c066568"
+    },
+    {
+      "path": "/images/image_thumb7.png",
+      "bytes": 38251,
+      "sha256": "5d0fca0186a481e7b6825f1a440b0daf189336d88a87e6b60e51c273d9d0450a"
+    },
+    {
+      "path": "/images/image_thumb_1.png",
+      "bytes": 71876,
+      "sha256": "e225e1635f743b49ebf9793b86723d996a8a17904f1685f2e302449e8e39ba71"
+    },
+    {
+      "path": "/images/image_thumb_2.png",
+      "bytes": 34386,
+      "sha256": "207caccd7f99d786306135fb856d9c93f13920456d916cb4bd6d6b679acb9cb3"
+    },
+    {
+      "path": "/images/image_thumb_3.png",
+      "bytes": 96590,
+      "sha256": "a828d0a435863e89a73ae36fc95282856b3a772aa94b18bb4c98f1014f4bb46c"
+    },
+    {
+      "path": "/images/image_thumb_4.png",
+      "bytes": 192631,
+      "sha256": "c74b0bbba6ed21fb2311d76acce4c11738d77aa22a630c41471b5d2cd5075348"
+    },
+    {
+      "path": "/images/image_thumb_5.png",
+      "bytes": 121915,
+      "sha256": "afc347d54f005bbc596bb08fa1ce243ce25288d133d1d9a2e00c058b0601c377"
+    },
+    {
+      "path": "/images/lex2.jpg",
+      "bytes": 3977,
+      "sha256": "ad43d67f12e492c92dc696ff6135be98055587ac1f19ac9304f47e247e25659c"
+    },
+    {
+      "path": "/images/macmini.jpg",
+      "bytes": 9313,
+      "sha256": "cc5a384fb6a9167364df59e3d2af258b921aabdcaa6e9b62bfe8cc61a8524a4e"
+    },
+    {
+      "path": "/images/mvvm-introducing-the-message-visualizers-image_thumb.png",
+      "bytes": 53222,
+      "sha256": "cd84c75bf8a0b4d7ebb0a0045ec4245d5beb68b21bb3c720a27dc2561e63ac40"
+    },
+    {
+      "path": "/images/mvvm-introducing-the-message-visualizers-image_thumb_1.png",
+      "bytes": 48491,
+      "sha256": "26576b64e08de4fbe5eb6accd2ec44eec5b059d3e76843fd025ad3f48bd34066"
+    },
+    {
+      "path": "/images/mvvm-introducing-the-message-visualizers-image_thumb_2.png",
+      "bytes": 41879,
+      "sha256": "3d8fa30465e739ffa86367ef5dc493872b393ea626a4d0c4907a0eb6be69ebf0"
+    },
+    {
+      "path": "/images/mvvm-iuivisualizer-and-event-management-with-behaviors-image_thumb.png",
+      "bytes": 419343,
+      "sha256": "cd5a3b423f3427450b670cdf8909703c42de0a601a4dd45391f80c21ceff9810"
+    },
+    {
+      "path": "/images/mvvm-iuivisualizer-and-event-management-with-behaviors-image_thumb_1.png",
+      "bytes": 118473,
+      "sha256": "df07b543f7f59ff93a61b162716739600e7fb90be5617723581f16dafbb75415"
+    },
+    {
+      "path": "/images/mvvm-iuivisualizer-and-event-management-with-behaviors-image_thumb_2.png",
+      "bytes": 35463,
+      "sha256": "ca2766d3357deaa14da45e7465d71fd4ca368ab3c337d3cfeaf9a6fa382d7766"
+    },
+    {
+      "path": "/images/mvvm-iuivisualizer-and-event-management-with-behaviors-image_thumb_3.png",
+      "bytes": 35436,
+      "sha256": "dc362498dd045720da4485c789356c76fbb4a92eeb0adec10f4668c5ee04e030"
+    },
+    {
+      "path": "/images/mvvm-iuivisualizer-and-event-management-with-behaviors-image_thumb_4.png",
+      "bytes": 35936,
+      "sha256": "0fa50c5b57133943f699e37fc91b365c9b33efea165675ad4830fcc01d303c11"
+    },
+    {
+      "path": "/images/mvvm-views-and-viewmodels-sample-run1.jpg",
+      "bytes": 188396,
+      "sha256": "98c52f2ebfc93b5a96014facc750b1f7e5b147b0e8f2dc12c51222c634accc82"
+    },
+    {
+      "path": "/images/navpage_ss.jpg.jpg",
+      "bytes": 63741,
+      "sha256": "3fbcc8b661a29d3f1fbd7f5cfa7eab3a68b4abc4c6906b690ee585464380b89b"
+    },
+    {
+      "path": "/images/nddnug-logomark.png",
+      "bytes": 3860,
+      "sha256": "cf159bdbf1bd759d34930519e4997766c3278f21cecc1526ed65ca0cd2ddc176"
+    },
+    {
+      "path": "/images/nuget_pic1-300x200.jpg",
+      "bytes": 16696,
+      "sha256": "19300c72bb0b710714b56414299538773fc1b857b45e16b0ab4033967f54f410"
+    },
+    {
+      "path": "/images/nuget_pic1.jpg",
+      "bytes": 138565,
+      "sha256": "375f30e57338ae155300efc170bc3ddee5dafc335c92fb4619da7fb477d53d31"
+    },
+    {
+      "path": "/images/pi-calculator.jpg",
+      "bytes": 20472,
+      "sha256": "ac9abc7975c748d2b2980a49a1cbd14ab6cce565e6ee424b5728013705282a99"
+    },
+    {
+      "path": "/images/platformtype.JPG",
+      "bytes": 7488,
+      "sha256": "76d5172e70f98355dd629d6d8ae54a877f890ce55458adfcc5cd687dcac39866"
+    },
+    {
+      "path": "/images/project_screen.jpg",
+      "bytes": 120850,
+      "sha256": "1c073a8058619e654ee9119687690b55720c6cbf3412f36f1d666169fb6d3703"
+    },
+    {
+      "path": "/images/rCat001.jpg",
+      "bytes": 257819,
+      "sha256": "b0ada3bb505d734365903b8fedc4e930fe6987fc1daa596cc51debd884b115e2"
+    },
+    {
+      "path": "/images/rCat002.jpg",
+      "bytes": 123461,
+      "sha256": "4dc9631973e789e8fc4250472bf7833a9ea2dfcfb088614b2ba6455abfead06d"
+    },
+    {
+      "path": "/images/rCat003.jpg",
+      "bytes": 101527,
+      "sha256": "7142b42e65bd0c748f2133650cc99e5283f01c21cf6e1d2aa2c6b764f0243c89"
+    },
+    {
+      "path": "/images/sample-run1.jpg",
+      "bytes": 188396,
+      "sha256": "98c52f2ebfc93b5a96014facc750b1f7e5b147b0e8f2dc12c51222c634accc82"
+    },
+    {
+      "path": "/images/sequence-dot-plots-part-ii-image.png",
+      "bytes": 249865,
+      "sha256": "f0d076fdd80a8ae08c3d17a106248224c7a839055dca61def1fdfdb270757e36"
+    },
+    {
+      "path": "/images/sequence-dot-plots-part-ii-image1.png",
+      "bytes": 70818,
+      "sha256": "07a25cbcfaf2df3c769011502374984c00a7b16e69b09e51457f12e6221b7d41"
+    },
+    {
+      "path": "/images/sequence-dot-plots-part-ii-image_thumb.png",
+      "bytes": 115720,
+      "sha256": "12e369ca4c12aac003a60127d2cf50ce97dff4ca59c1197f7fd91bd53750ac4c"
+    },
+    {
+      "path": "/images/sequence-dot-plots-part-ii-image_thumb1.png",
+      "bytes": 56105,
+      "sha256": "b1945707ecc03065e671df006011b07cf8ad1866b8b7941281a2489cba51e052"
+    },
+    {
+      "path": "/images/ste001.jpg",
+      "bytes": 13420,
+      "sha256": "301b14a2607ec90b67d721d3b825cb374683f82a3721c1df27633ea38a353ba3"
+    },
+    {
+      "path": "/images/ste002.jpg",
+      "bytes": 8375,
+      "sha256": "a0ff0acb0b950d5e4fd3e15dc2aad9dc74977b74cdaffbf58dac63d299ba692c"
+    },
+    {
+      "path": "/images/ste003.jpg",
+      "bytes": 4809,
+      "sha256": "f1e298b317f299114886e11cafa6ac3e66db57e25b9e6a8fce59333883f43d61"
+    },
+    {
+      "path": "/images/ste004.jpg",
+      "bytes": 19038,
+      "sha256": "71a4f9dc58f2f4a74806fdc69d6b3ee0f5456cacda91846c364383084a468b04"
+    },
+    {
+      "path": "/images/store-1024x640.png",
+      "bytes": 387156,
+      "sha256": "3f180ae6797727911129c20d50d55f0e2c18c2b0bef4794eb2dce33e0eae2e31"
+    },
+    {
+      "path": "/images/store.png",
+      "bytes": 2025903,
+      "sha256": "9c536e41ac3aba53f2ac198a482a0d165091f8868d7311b26af7a981cc5ac729"
+    },
+    {
+      "path": "/images/templatedir.jpg",
+      "bytes": 102503,
+      "sha256": "2d6d0336f62eca5bb06e49998504ad82ba5a67f1404511a0e96571138ef15d6c"
+    },
+    {
+      "path": "/images/touch_img.jpg",
+      "bytes": 68595,
+      "sha256": "fbfa4c284d513a4f842033f862f81ed6679bf8500c9e1f381a1d230362f278a1"
+    },
+    {
+      "path": "/images/unhandled_exception.jpg",
+      "bytes": 25833,
+      "sha256": "1873cff0e1341cbdc06ebdd2807a504484718af3cedafc644bd026d9d4a0746c"
+    },
+    {
+      "path": "/images/unit-testing-with-services-in-mvvm-helpers-image_thumb.png",
+      "bytes": 72503,
+      "sha256": "5267f08928f52ade9c6fac382079c20ab806b170cfeb1955403eb3941531a799"
+    },
+    {
+      "path": "/images/unit-testing-with-services-in-mvvm-helpers-image_thumb_1.png",
+      "bytes": 61444,
+      "sha256": "4ac4ade804f38bad19cbdbcbb62cb7b8b2cc26638e842f0f4623db728b33caae"
+    },
+    {
+      "path": "/images/unit-testing-with-services-in-mvvm-helpers-image_thumb_2.png",
+      "bytes": 102604,
+      "sha256": "7180d9a0fdcf71a92d8718165fbc3197714280024afe6c26a9d3de1b25325f2a"
+    },
+    {
+      "path": "/images/unit-testing-with-services-in-mvvm-helpers-image_thumb_3.png",
+      "bytes": 70623,
+      "sha256": "6c272ae01d044c7e3ded8c03bea1fbaf516ffd2e2bbe8ff19896f786293de831"
+    },
+    {
+      "path": "/images/using-the-message-mediator-service-in-mvvm-helpers-image_thumb.png",
+      "bytes": 62844,
+      "sha256": "f9cf24dcb1a08d581d2bc1f34eeae32f21e5fc617d2dab0d8facd50e02cdc91a"
+    },
+    {
+      "path": "/images/using-the-message-mediator-service-in-mvvm-helpers-image_thumb_1.png",
+      "bytes": 54354,
+      "sha256": "90907ef6616e427cdca43c5a73a9332ef47b77b2d91e9303d94c5d2402eac789"
+    },
+    {
+      "path": "/images/vs2008_02.jpg",
+      "bytes": 13354,
+      "sha256": "c40a933d3fc2acd7fdd906f76951ecd75c772dfec35d37bc2bb157c8cf59315f"
+    },
+    {
+      "path": "/images/vs2008_05.jpg",
+      "bytes": 18220,
+      "sha256": "524900edced8f459e6c077c2e85e55bbcc0fac63eebb890cbe83b01a82199a2f"
+    },
+    {
+      "path": "/images/vs2008_06.jpg",
+      "bytes": 17845,
+      "sha256": "603f4001b02404f27e246b597637231f06f6daafaee9564ceee438f97aaf2454"
+    },
+    {
+      "path": "/images/vs2008_07.jpg",
+      "bytes": 25041,
+      "sha256": "339a1bc0d31636381bb089f2c85c1bc99c635ba0fe8b4a15b3cdd90a38cc2942"
+    },
+    {
+      "path": "/images/vs2008_09.jpg",
+      "bytes": 20224,
+      "sha256": "9df728b51702ed96031518b227db020746910e3db7c099883219b8243dd6718c"
+    },
+    {
+      "path": "/images/vs2008_10.jpg",
+      "bytes": 27437,
+      "sha256": "f4dceaa327d8283508003f1bfcd87d7c2cf57348a0e189682d8e171ef254f73b"
+    },
+    {
+      "path": "/images/vs2k8_using.jpg",
+      "bytes": 22201,
+      "sha256": "07d3f3ebd464b54c177d61efbd8bf711553aa74c10760d75f6bbeeba3531b2ff"
+    },
+    {
+      "path": "/images/vserr_metro.png",
+      "bytes": 9986,
+      "sha256": "638925004d469cd35e15c1420099f4980d625df8743aaab1dae859977a2acfda"
+    },
+    {
+      "path": "/images/vsnet2008_1.jpg",
+      "bytes": 30198,
+      "sha256": "9d1007fb0c00b3249a2fcf5efa55b5f5d6a61decf67abbf5992470881c946e38"
+    },
+    {
+      "path": "/images/wpf-prism-biology-image2.png",
+      "bytes": 183982,
+      "sha256": "b1b9c47d36f10d832cc19b1937fb8e65c981bf538309a294fecd02ed7523bb45"
+    },
+    {
+      "path": "/images/wpf-prism-biology-image_thumb.png",
+      "bytes": 168281,
+      "sha256": "c046db953f4f04aa3dcccb5452a3e51e97fa1af073a59ec00d53f1f695698342"
+    },
+    {
+      "path": "/images/wpf-prism-biology-image_thumb2.png",
+      "bytes": 185654,
+      "sha256": "13de99745acd494318290fc354aea63d7111d881c8da982663743fa0abe8cb84"
+    },
+    {
+      "path": "/images/wpf_rocks.jpg",
+      "bytes": 16207,
+      "sha256": "f9f7624318400038b5c52a2c76f9869fef825a8e7acbf3319c7aa3551166cb7f"
+    },
+    {
+      "path": "/images/wsabio_screen1-1024x640.jpg",
+      "bytes": 134565,
+      "sha256": "828ecca46a41428c8bc75d0ab75e00774a9314ae8da751d435c1fdcb1e01d911"
+    },
+    {
+      "path": "/images/wsabio_screen1.jpg",
+      "bytes": 295576,
+      "sha256": "a6a7b5c8fb7ca5c60d2aa091c844babcb807aa773ed2823b07e425bd67c4084a"
+    },
+    {
+      "path": "/images/wsabio_screen2-1024x640.jpg",
+      "bytes": 181309,
+      "sha256": "fc044325bcbc9a6dee9a4497e1c092ee0fe28747583006c3527e942a38fb5f8d"
+    },
+    {
+      "path": "/images/wsabio_screen2.jpg",
+      "bytes": 347590,
+      "sha256": "f2b13cac0eb58622c29035de5b379fb28554e1a543da03a9a1df8e1531c0bf61"
+    },
+    {
+      "path": "/samples/Async.BlastExample.zip",
+      "bytes": 2331121,
+      "sha256": "3e45f943cd5d17848bff6424a37a60db24f4d41a090cf5d6dd4a9e6297147748"
+    },
+    {
+      "path": "/samples/ButtonBehaviors.WinRT.zip",
+      "bytes": 593104,
+      "sha256": "f26419a71d1b44dc349f41e3084d88f41d645bd23a11829c50d4d9a9896b53e4"
+    },
+    {
+      "path": "/samples/CustomTypeProviderSample.zip",
+      "bytes": 40166,
+      "sha256": "256e99986e31b3439e9a8fcfb4bc31134fcc1f27a712fc9322ad5094ffe7f77e"
+    },
+    {
+      "path": "/samples/DeferredBindingSample.zip",
+      "bytes": 15791,
+      "sha256": "2d35a05807b3682d366239b6e6f6cf0fb1319599e9844a575f2edb763a0632f7"
+    },
+    {
+      "path": "/samples/DifferentSizedTiles.Canvas.zip",
+      "bytes": 1101671,
+      "sha256": "6421fd7d862534d30dddc97f158980983694d205a0237eef0a8404cfce24d8e6"
+    },
+    {
+      "path": "/samples/ExtensionEvents.zip",
+      "bytes": 45691,
+      "sha256": "2d5bde48a3f8a48fa17aef4b8cb3fd014b4994217ce357b5eab4f49356cec159"
+    },
+    {
+      "path": "/samples/FocusTest.zip",
+      "bytes": 19304,
+      "sha256": "1851a69c235f9d3c15891fe5b029e55c071065b7d1f2983e8b97478ecf2fdaca"
+    },
+    {
+      "path": "/samples/GotoStateTest.zip",
+      "bytes": 2988722,
+      "sha256": "c7bbc99b4bb45bad64b36eb3939d4fa2376eb740009453953f1d7afa6444f710"
+    },
+    {
+      "path": "/samples/MTD.Webcast.zip",
+      "bytes": 7039403,
+      "sha256": "9e42c1e10e6f809a5f55378860aabf6c27504e273bf4c93c841698cebc3d4c65"
+    },
+    {
+      "path": "/samples/MessageMediatorExamples.zip",
+      "bytes": 1929724,
+      "sha256": "b8a67bc15754fd2831467cd3e4ef655c8b6eaf0d9fe4120c008aa1ac7c6c5b35"
+    },
+    {
+      "path": "/samples/MixingSynchAndAsync.WSA.TestApp.zip",
+      "bytes": 22813,
+      "sha256": "829a8ba9c82170379c9bb1cf93a3e1996df48748c9b500d38101f3209d745725"
+    },
+    {
+      "path": "/samples/NumericTextBox.Win81.zip",
+      "bytes": 587425,
+      "sha256": "ce1a5fd708b806899644b3919d7bca0602363648587956944bb930547ffacb5d"
+    },
+    {
+      "path": "/samples/OutlineTextTest.zip",
+      "bytes": 1613800,
+      "sha256": "b92a6305a92c71702948ec8b1b5fdc4e190ab3476f651f747292c21cdd089a61"
+    },
+    {
+      "path": "/samples/PictureViewer.zip",
+      "bytes": 220423,
+      "sha256": "e770ea87aeb22202249db4cc411dae4abdffc50543fab5122f5188c029b0abc0"
+    },
+    {
+      "path": "/samples/RadioButtonBinding.zip",
+      "bytes": 55802,
+      "sha256": "b7876a85ff8e2a8c362afa84594347dbec2e22b3a7d3c0a466215e50a7b4747d"
+    },
+    {
+      "path": "/samples/RenameTreeNode.zip",
+      "bytes": 260585,
+      "sha256": "2e1baf8816fdf58abd73cd34fd649076c14a0e5ad2a23a2c71c48c002b539b50"
+    },
+    {
+      "path": "/samples/SampleBoxes.zip",
+      "bytes": 1028738,
+      "sha256": "6b15a74decab0ca09d887d5c25995cca3cc6cc4c3ac28c074c003343a75c1eb4"
+    },
+    {
+      "path": "/samples/SequenceAnalyzer.zip",
+      "bytes": 6263601,
+      "sha256": "775e826e0d48d2e0621bddc401fd8f0219a2a39dd26363c66cb24f687ee5a955"
+    },
+    {
+      "path": "/samples/SequenceDotPlot.part1.zip",
+      "bytes": 2400283,
+      "sha256": "c251eb8cc4c504b88a6ac510d39aceae73fe31d2cce705e2125215570d272d18"
+    },
+    {
+      "path": "/samples/SequenceDotPlot.part2.zip",
+      "bytes": 2401915,
+      "sha256": "67048504a8ffe061eedaf8e5cbb28b6f1c15b22f8f8d7016115af627cad032a3"
+    },
+    {
+      "path": "/samples/ServiceReplacement.zip",
+      "bytes": 1926273,
+      "sha256": "f84a0aed6cf6f9aadf115131302e614a3f18cb8522116e0c21dc83ad0ba8ee6f"
+    },
+    {
+      "path": "/samples/ServiceReplacementWithTests.zip",
+      "bytes": 1932730,
+      "sha256": "0687f3b1c7f05671d47a97e9e22890c92f72fe97c05c28589092d149a2b285ab"
+    },
+    {
+      "path": "/samples/SimpleEditor.zip",
+      "bytes": 24187,
+      "sha256": "c373f0d52f2267ca492bc1fbd2c3cad3006fd8814cdd5db07e2bb103431bfb78"
+    },
+    {
+      "path": "/samples/SynchronizedList.zip",
+      "bytes": 1093186,
+      "sha256": "e2193c5a6b1e571e7217b71842b5b82c8fb7f94f4d6d25abd6c936f4908e3d88"
+    },
+    {
+      "path": "/samples/TestMvvm.Win8_.zip",
+      "bytes": 607829,
+      "sha256": "d57c1855c854a71a4e5c3809d1a292591e967c3bf7e0ed4f1cc3c2f650805281"
+    },
+    {
+      "path": "/samples/V2SampleApp.zip",
+      "bytes": 277895,
+      "sha256": "5c214d1f9044ae4f73d7858a8c27425dd5eeeac651fc67e1c618a7b6a6589d28"
+    },
+    {
+      "path": "/samples/VisulizerTest.zip",
+      "bytes": 51751,
+      "sha256": "4ae141c2e9b451a80a5b014be397499bb44020decff8bf8e1cd224d77ff912d2"
+    },
+    {
+      "path": "/samples/WSA.FocusTests.zip",
+      "bytes": 592107,
+      "sha256": "3a9bc277b4cd113fa4e547bb481e614a3c4b7511cdcc00261e318ba3a7fd79ce"
+    },
+    {
+      "path": "/samples/WatermarkPbox.zip",
+      "bytes": 1104885,
+      "sha256": "48f43bd653d43e0f6f49071bbb5c6459f30791b9eb54fa4845aa1d86cd793751"
+    },
+    {
+      "path": "/samples/WebAPI.Examples.zip",
+      "bytes": 646360,
+      "sha256": "4cf59598b94ad209b8b3c3c48581f8911a2e34b20e4f3c70fdf4fcae2b471a00"
+    },
+    {
+      "path": "/samples/Win7Interop.zip",
+      "bytes": 99542,
+      "sha256": "8c8adac11bdc52020215616bb4aba11391ed25879162bc54c62061b8d63f584a"
+    },
+    {
+      "path": "/samples/WinJS.Demos_.zip",
+      "bytes": 9120802,
+      "sha256": "f7f610e23bc0770953fcebc70d7f32f06fd4b67909be671b7fe2ec63d287430e"
+    },
+    {
+      "path": "/samples/WpfMvvmApplication.zip",
+      "bytes": 262189,
+      "sha256": "dcc34dd24d5e382f8dcf4d1553d57a47cab1967a50f9d3143663ef0eb348be44"
+    },
+    {
+      "path": "/samples/asyncop.zip",
+      "bytes": 92291,
+      "sha256": "d0f521f30d0e9cb1fcaa931ea4cda791109552ee6b81e00898c592d301e88605"
+    },
+    {
+      "path": "/samples/bio.wsa.zip",
+      "bytes": 1214925,
+      "sha256": "26412ca7768e867f5afcdb97722e0a46ca1af0806360431ffa247b3a95808d63"
+    },
+    {
+      "path": "/samples/demos.zip",
+      "bytes": 3984088,
+      "sha256": "896c2dc360f58eb3ccfb2d6cedd5b911095bdaa3040a93d56cfc19f96d980c8a"
+    },
+    {
+      "path": "/samples/gesture_sample.zip",
+      "bytes": 35390,
+      "sha256": "74e017d605f5bb90ec83dfb195702433f7e9bebc2a415c566333c8d0bc09907f"
+    },
+    {
+      "path": "/samples/mbf.demos.zip",
+      "bytes": 2346035,
+      "sha256": "53b96073bf1f0af991078c7b577021fe28100cb9392ccc874f577e1c53e9e168"
+    },
+    {
+      "path": "/samples/menucheckbox.zip",
+      "bytes": 9305,
+      "sha256": "310c7182720dbb19f2d3b5985228ae4b1a4d9f3d72339365d90c6670d1c58ea0"
+    },
+    {
+      "path": "/samples/tfscmd.zip",
+      "bytes": 1827119,
+      "sha256": "f6dadada447f5adc24e04cfed524867da7502952a19313a49b37a5393b626e9b"
+    },
+    {
+      "path": "/samples/touch_sample.zip",
+      "bytes": 50589,
+      "sha256": "77e7bb6076b015a2bdb56bdc08998f83d32c21a751ba1ad4d900c9ed8cdb1903"
+    }
+  ]
+}

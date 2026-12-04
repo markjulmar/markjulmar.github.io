@@ -1,0 +1,26 @@
+---
+title: "MDX example (unpublished draft)"
+date: "2026-12-04"
+url: "/examples/mdx.html"
+description: "A draft showing reusable components and an interactive React example."
+draft: true
+---
+
+import Callout from '../../components/Callout.astro';
+import Counter from '../../components/Counter';
+
+This unpublished draft appears when you run `npm run dev`. It is excluded from the production site and feed.
+
+## Markdown and components
+
+You can keep writing ordinary **Markdown**, including links and code blocks, and add components where they help explain an idea.
+
+<Callout title="A reusable note">
+  This callout is rendered as static HTML. It does not send JavaScript to the browser.
+</Callout>
+
+## An interactive React example
+
+<Counter client:visible initialCount={0} />
+
+The counter loads its React code when it becomes visible. Archived articles without interactive components remain static pages.

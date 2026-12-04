@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPosts, formatDate } from '../lib/blog';
+const posts = await getPosts();
+---
+<Base>
+  <h1 class="post-list-heading">Posts</h1>
+  <ul class="post-list">
+    {posts.map((post) => <li>
+      <time class="post-meta" datetime={post.data.date}>{formatDate(post.data.date)}</time>
+      <h2><a class="post-link" href={post.data.url}>{post.data.title}</a></h2>
+    </li>)}
+  </ul>
+  <p class="rss-subscribe">Subscribe <a href="/feed.xml">via RSS</a></p>
+</Base>
