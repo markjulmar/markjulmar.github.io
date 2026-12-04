@@ -2,10 +2,14 @@
 import Base from '../../layouts/Base.astro';
 import Contact from '../../components/Contact.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import CompanyExperience from '../../components/CompanyExperience.astro';
 import { projects } from '../../data/projects';
 ---
-<Base title="Selected work" canonical="/work/" description="Selected public projects by Mark Smith: documentation tools, experimental AI workflows, Windows telephony libraries, and .NET document automation." wide>
-  <header class="page-heading"><p class="eyebrow">Selected public projects</p><h1>Tools, experiments,<br />and building blocks.</h1><p class="lead">A selection of public work across content tooling, applied AI, systems integration, and .NET libraries. Each repository provides its own details, licensing, and project status.</p></header>
-  <div class="project-grid work-project-grid">{projects.map((project) => <ProjectCard project={project} detailed />)}</div>
-  <Contact compact />
+<Base title="Work and experience" canonical="/work/" description="Companies Mark Smith has helped through product leadership, architecture consulting, and software development, alongside selected public projects." wide>
+  <CompanyExperience />
+  <section class="work-project-section" aria-labelledby="projects-title">
+    <div class="section-heading"><p class="eyebrow">Selected public projects</p><h2 id="projects-title">Tools, experiments, and building blocks.</h2><p class="work-project-intro">A selection of public work across content tooling, applied AI, systems integration, and .NET libraries. Each repository provides its own details, licensing, and project status.</p></div>
+    <div class="project-grid work-project-grid">{projects.map((project) => <ProjectCard project={project} detailed headingLevel="h3" />)}</div>
+  </section>
+  <Contact />
 </Base>

@@ -1,8 +1,8 @@
 ---
 import type { Project } from '../data/projects';
-interface Props { project: Project; detailed?: boolean }
-const { project, detailed = false } = Astro.props;
-const Heading = detailed ? 'h2' : 'h3';
+interface Props { project: Project; detailed?: boolean; headingLevel?: 'h2' | 'h3' }
+const { project, detailed = false, headingLevel } = Astro.props;
+const Heading = headingLevel ?? (detailed ? 'h2' : 'h3');
 ---
 <article class:list={['project-card', { 'project-card-detailed': detailed }]} id={project.id}>
   <div class="project-card-top"><span class="eyebrow">{project.category}</span>
