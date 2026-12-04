@@ -1,0 +1,21 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getPosts, formatDate, postDescription } from '../lib/blog';
+export async function getStaticPaths() {
+  return (await getPosts()).map((post) => ({
+    params: { path: post.data.url.replace(/^\//, '').replace(/\.html$/, '').replace(/\/$/, '') }, props: { post },
+  }));
+}
+interface Props { post: CollectionEntry<'blog'> }
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={post.data.title} description={postDescription(post)} canonical={post.data.url} articleDate={post.data.date}>
+  <article class="post">
+    <header class="post-header"><h1 class="post-title">{post.data.title}</h1>
+      <p class="post-meta"><time datetime={post.data.date}>{formatDate(post.data.date)}</time></p>
+    </header>
+    <div class="post-content"><Content /></div>
+  </article>
+</Base>
