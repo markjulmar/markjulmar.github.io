@@ -76,7 +76,7 @@ npm run verify
 npm run preview
 ```
 
-The MDX smoke test builds the example as a published article in an isolated `.astro/mdx-smoke/` output directory and verifies its components, browser assets, and feed rendering. It never publishes the draft. The production verifier checks the imported archive's exact `.html` routes, legacy redirects, asset hashes, local links, feed, sitemap, draft exclusion, and every retained ZIP copy against the original asset hashes.
+The MDX smoke test builds the example as a published article in an isolated `.astro/mdx-smoke/` output directory and verifies its components, browser assets, and feed rendering. It never publishes the draft. The production verifier checks the imported archive's exact `.html` routes, legacy redirects, asset hashes, local links, feed, sitemap, draft exclusion, and all 41 original ZIP downloads against their original hashes in both `public/` and the build output.
 
 Pull requests run checks and upload the static site as a workflow artifact. Pushes to `master` build and deploy with `.github/workflows/deploy.yml` once **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. Keep **Custom domain** set to `julmar.com` and **Enforce HTTPS** enabled. The current DNS records do not change for this migration.
 
@@ -86,6 +86,6 @@ All 110 live article URLs and the root image/download paths are retained. The 11
 
 Astro only publishes `dist/`. The maintained article sources are in `src/content/blog/`, pages are in `src/pages/`, and public images/downloads are in `public/`. The obsolete Jekyll pages, duplicate post/image sources, generated HTML, Ruby dependencies, and completed migration scripts have been removed. Their originals remain available in Git history before the cleanup.
 
-All ZIP files are deliberately retained, including the legacy copies in `samples/` and `_site/samples/`; these two directories are not published by Astro. Downloads served by the website come from `public/samples/`. Keep these files at their existing paths. The `_site/` ignore rule prevents accidentally committing old generated output again; the retained ZIP files are already tracked.
+All 41 original sample ZIPs are retained in `public/samples/` and are served at their existing `/samples/` URLs. The 82 byte-identical, unpublished copies formerly under `samples/` and `_site/samples/` have been removed. Edit or add downloads in `public/samples/`; the `_site/` ignore rule prevents accidentally committing old generated output again.
 
 `src/data/migration-manifest.json` remains an active compatibility baseline: verification uses its historical URLs and asset hashes, and the Atom feed uses it to preserve imported entry identities. The published custom-domain marker is `public/CNAME`; keep it set to `julmar.com`.
